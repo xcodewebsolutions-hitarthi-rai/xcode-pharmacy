@@ -1,6 +1,6 @@
 import type { Dictionary } from './types';
 
-export const PRODUCT_NAME_HI = 'Xcode Pharmacy Store';
+export const PRODUCT_NAME_HI = 'Pharmacy Store Data';
 
 export const hi: Dictionary = {
   language: 'hi',

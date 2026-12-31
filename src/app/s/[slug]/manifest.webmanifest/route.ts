@@ -16,11 +16,11 @@ export async function GET(
     ? store.counterName
       ? `${store.name} — ${store.counterName}`
       : store.name
-    : 'Xcode Pharmacy Store';
+    : 'Pharmacy Store Data';
 
   const manifest = {
     name,
-    short_name: store ? store.name.slice(0, 20) : 'Xcode Pharmacy',
+    short_name: store ? store.name.slice(0, 20) : 'Pharmacy Data',
     description: 'Customer pharmacy page (demo, sample data).',
     start_url: store ? `/s/${store.slug}` : '/',
     scope: '/',

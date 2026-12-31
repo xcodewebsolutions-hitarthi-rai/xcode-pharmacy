@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { QrCode, SlidersHorizontal, ArrowRight } from 'lucide-react';
+import { QrCode, ArrowRight } from 'lucide-react';
 import { pharmacyRepository } from '@/lib/data/repository';
 import { PRODUCT_NAME_EN } from '@/i18n/en';
 import { PwaRegistrar } from '@/components/PwaRegistrar';
@@ -21,7 +21,7 @@ export default function DemoDirectoryPage() {
               className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#156D3F] text-base font-bold text-white"
               aria-hidden="true"
             >
-              XP
+              PS
             </span>
             <div>
               <h1 className="text-2xl font-bold text-slate-900">{PRODUCT_NAME_EN}</h1>
@@ -98,13 +98,6 @@ export default function DemoDirectoryPage() {
                   <QrCode className="h-4 w-4" aria-hidden="true" />
                   <span>Open via QR link</span>
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </Link>
-                <Link
-                  href={`/s/${store.slug}?demo=1`}
-                  className="inline-flex min-h-tap items-center justify-center gap-2 rounded-xl border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-800 hover:bg-slate-100"
-                >
-                  <SlidersHorizontal className="h-4 w-4" aria-hidden="true" />
-                  <span>Open with ?demo=1</span>
                 </Link>
               </div>
             </article>

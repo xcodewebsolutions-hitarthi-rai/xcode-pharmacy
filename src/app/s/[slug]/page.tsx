@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: StoreRouteProps): Promise<Met
   const store = pharmacyRepository.getStoreBySlug(slug);
   if (!store) {
     return {
-      title: 'Pharmacy not found — Xcode Pharmacy Store',
+      title: 'Pharmacy not found — Pharmacy Store Data',
       robots: { index: false, follow: false },
     };
   }

@@ -15,7 +15,7 @@ const anekLatin = Anek_Latin({
 });
 
 export const metadata: Metadata = {
-  title: 'Xcode Pharmacy Store — Demo Prototype',
+  title: 'Pharmacy Store Data — Demo Prototype',
   description: 'Customer-facing pharmacy QR page demo with sample data.',
   robots: {
     index: false,

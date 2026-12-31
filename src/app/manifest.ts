@@ -2,8 +2,8 @@ import type { MetadataRoute } from 'next';
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'Xcode Pharmacy Store — Demo',
-    short_name: 'Xcode Pharmacy',
+    name: 'Pharmacy Store Data — Demo',
+    short_name: 'Pharmacy Data',
     description: 'Pharmacy QR store page demo with sample data.',
     start_url: '/',
     display: 'standalone',

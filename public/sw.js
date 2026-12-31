@@ -1,5 +1,5 @@
 /**
- * Minimal offline-first Service Worker for Xcode Pharmacy Store.
+ * Minimal offline-first Service Worker for Pharmacy Store Data.
  * - Caches visited store HTML pages, static assets, and medicine JSON datasets.
  * - When offline, serves the last loaded page/data so customers still see the store details.
  * - Zero tracking, zero analytics, never stores what customers search.

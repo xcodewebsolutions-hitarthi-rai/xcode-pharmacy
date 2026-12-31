@@ -1,4 +1,4 @@
-# Xcode Pharmacy Store — Demo Prototype
+# Pharmacy Store Data — Demo Prototype
 
 Customer-facing QR store page demo for medical stores in Uttar Pradesh, built with **Next.js (App Router)**, **React**, **TypeScript**, and **Tailwind CSS**, ready for immediate **Vercel** deployment and structured to swap cleanly to a **NestJS + Supabase (PostgreSQL)** backend later.
 
@@ -59,4 +59,4 @@ QR images are written to `public/qr/*.png` and linked directly on `/`.
 - Phone, WhatsApp, and Google Maps links use dummy Indian numbers (`+91 98765 00001–00004`) until real numbers are supplied.
 - Hindi wording (including the draft disclaimer and PTR/PTC notes) lives in `src/i18n/hi.ts` and should be reviewed by a native Hindi speaker before sharing externally.
 - The disclaimer wording is a draft until legal approval.
-- Next.js PWA icons are crisp vector SVGs (no red cross on white) using `Xcode Pharmacy Store` initials (`XP`).
+- Next.js PWA icons are crisp vector SVGs (no red cross on white) using `Pharmacy Store Data` initials (`PS`).
