@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --store-color: #156d3f;
+  --store-color-dark: #105330;
+  --store-color-soft: #edf5f0;
+  --store-color-border: #bdd6c7;
+  --store-color-ink: #125c35;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-size: 1rem;
+  line-height: 1.5;
+  background-color: #f8fafc;
+  color: #0f172a;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* Keep horizontal filter chip rows clean on phones */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Ensure crisp focus rings everywhere for keyboard accessibility (WCAG 2.2 AA) */
+:focus-visible {
+  outline: 2px solid var(--store-color);
+  outline-offset: 2px;
+}

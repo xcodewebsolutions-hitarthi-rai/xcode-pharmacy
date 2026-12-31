@@ -1,0 +1,1001 @@
+brand,generic,strength,form,pack,manufacturer,mrp,selling_rate,ptr,ptc,quantity,prescription
+Sample Para 500,Paracetamol,500 mg,Tablet,Strip of 15 tablets,Sample Pharma A,18.00,0,12.00,16.00,120,no
+Sample Para 650,Paracetamol,650 mg,Tablet,Strip of 15 tablets,Sample Pharma B,34.00,30.00,21.00,30.00,85,no
+Sample Panto 40,Pantoprazole,40 mg,Tablet,Strip of 15 tablets,Sample Pharma B,95.00,88.00,61.00,85.00,40,yes
+Sample Azi 500,Azithromycin,500 mg,Tablet,Strip of 5 tablets,Sample Pharma A,120.00,0,78.00,110.00,0,yes
+Sample Para Syrup,Paracetamol,250 mg/5 ml,Syrup,60 ml bottle,Sample Pharma C,42.00,0,28.00,38.00,25,no
+Sample Diclo Gel,Diclofenac,1%,Gel,30 g tube,Sample Pharma B,78.00,72.00,50.00,70.00,18,no
+Sample ORS,Oral rehydration salts,21 g,Powder,Sachet,Sample Pharma C,22.00,0,15.00,20.00,200,no
+Sample Cetz 10,Cetirizine,10 mg,Tablet,Strip of 10 tablets,Sample Pharma D,24.00,21.00,14.00,20.00,64,no
+Sample Amox 500,Amoxicillin,500 mg,Capsule,Strip of 10 capsules,Sample Pharma A,89.00,80.00,56.00,78.00,32,yes
+Sample Ibu 400,Ibuprofen,400 mg,Tablet,Strip of 15 tablets,Sample Pharma E,28.00,25.00,17.00,24.00,70,no
+Sample Levocet 5,Levocetirizine,5 mg,Tablet,Strip of 10 tablets,Sample Pharma D,48.00,42.00,29.00,41.00,0,yes
+Sample Cough Relief,Dextromethorphan + Chlorpheniramine,10 mg/5 ml,Syrup,100 ml bottle,Sample Pharma C,105.00,95.00,68.00,92.00,44,no
+Sample Antacid Mint,Aluminium Hydroxide + Magnesium,250 mg/5 ml,Syrup,170 ml bottle,Sample Pharma B,112.00,99.00,71.00,98.00,52,no
+Sample Mupi Oint,Mupirocin,2%,Ointment,5 g tube,Sample Pharma F,135.00,120.00,88.00,118.00,16,yes
+Sample Clotri Cream,Clotrimazole,1%,Cream,15 g tube,Sample Pharma D,62.00,56.00,40.00,55.00,27,no
+Sample Ceftri 1g Inj,Ceftriaxone,1 g,Injection,Vial with WFI,Sample Pharma A,68.00,0,42.00,60.00,35,yes
+Sample Panto IV,Pantoprazole,40 mg,Injection,Vial,Sample Pharma B,56.00,0,34.00,49.00,48,yes
+Sample Insulin R,Human Insulin Regular,40 IU/ml,Injection,10 ml vial,Sample Pharma G,180.00,165.00,128.00,162.00,12,yes
+Sample Vit D3 60K,Cholecalciferol,60000 IU,Sachet,1 g sachet,Sample Pharma E,38.00,34.00,24.00,33.00,90,no
+Sample Cal Plus,Calcium Carbonate + Vitamin D3,500 mg,Tablet,Strip of 15 tablets,Sample Pharma F,94.00,85.00,60.00,84.00,58,no
+Sample Cure AcecloP,Aceclofenac + Paracetamol,100 mg + 325 mg,Capsule,Strip of 15 capsules,Sample Pharma B,60.00,57.00,34.96,55.57,63,yes
+Sample SilvS Pro,Silver Sulfadiazine,1%,Gel,20 g tube,Sample Pharma F,82.00,74.00,57.88,75.25,113,no
+Sample MontLC Fast,Montelukast + Levocetirizine,10 mg + 5 mg,Capsule,Strip of 10 capsules,Sample Pharma G,184.00,166.00,126.15,174.17,90,yes
+Sample Kaveri Telmi,Telmisartan,40 mg,Capsule,Strip of 10 capsules,Sample Meditech,109.00,98.00,67.63,94.95,0,yes
+Sample Surya Mero,Meropenem,1 g,Injection,Vial,Sample Care Labs,768.00,666.00,518.13,645.77,78,yes
+Sample Sample Ondan,Ondansetron,8 mg,Capsule,Strip of 10 capsules,Sample Pharma A,67.00,58.00,47.06,60.23,0,yes
+Sample Alben DS,Albendazole,200 mg/5 ml,Tablet,Strip of 10 tablets,Sample Pharma B,19.00,0,12.36,17.28,47,yes
+Sample Tru Azi,Azithromycin,500 mg,Tablet,Strip of 6 tablets,Sample Pharma B,176.00,158.00,116.53,163.35,0,yes
+Sample Arogya MoxiEye,Moxifloxacin Eye Drops,0.5%,Inhaler,200 MD inhaler,Sample Pharma D,105.00,99.00,68.00,98.90,37,yes
+Sample Kaveri Zinc,Zinc Sulphate,50 mg,Tablet,Strip of 15 tablets,Sample Pharma G,46.00,0,31.55,42.60,94,no
+Sample MontLC Care,Montelukast + Levocetirizine,10 mg + 5 mg,Tablet,Strip of 6 tablets,Sample Lifesciences,206.00,178.00,146.41,192.15,58,yes
+Sample Zen Aspi,Aspirin,75 mg,Tablet,Strip of 10 tablets,Sample Pharma G,22.00,21.00,15.36,20.56,0,yes
+Sample MoxiEye SR,Moxifloxacin Eye Drops,0.5%,Sachet,21 g sachet,Sample Pharma D,190.00,179.00,121.73,164.99,85,yes
+Sample Heal CalD,Calcium + Vitamin D3,500 mg + 250 IU,Capsule,Strip of 10 capsules,Sample Care Labs,96.00,87.00,67.24,86.37,0,no
+Sample Ondan Fast,Ondansetron,8 mg,Capsule,Strip of 10 capsules,Sample Care Labs,57.00,49.00,36.74,47.77,0,yes
+Sample Nova Glime,Glimepiride,4 mg,Capsule,Strip of 10 capsules,Sample Pharma F,88.00,0,63.29,73.59,52,yes
+Sample Kaveri Clopi,Clopidogrel,75 mg,Capsule,Strip of 10 capsules,Sample Care Labs,105.00,94.00,72.40,94.11,139,yes
+Sample Nova Sucra,Sucralfate,1 g/5 ml,Suspension,100 ml bottle,Sample Lifesciences,145.00,0,92.63,135.99,79,yes
+Sample Alben Kid,Albendazole,200 mg/5 ml,Tablet,Strip of 15 tablets,Sample Pharma G,28.00,26.00,18.31,23.59,74,yes
+Sample Apex MontLC,Montelukast + Levocetirizine,10 mg + 5 mg,Tablet,Strip of 10 tablets,Sample Pharma E,112.00,105.00,76.28,102.82,106,yes
+Sample Omez SR,Omeprazole,20 mg,Capsule,Strip of 15 capsules,Sample Pharma D,58.00,52.00,41.27,50.36,42,yes
+Sample Zinc Prime,Zinc Sulphate,20 mg,Capsule,Strip of 15 capsules,Sample Meditech,50.00,48.00,32.54,44.69,95,no
+Sample Glime Fast,Glimepiride,2 mg,Capsule,Strip of 10 capsules,Sample Pharma G,86.00,81.00,60.47,79.19,108,yes
+Sample Med Ibu,Ibuprofen,600 mg,Capsule,Strip of 10 capsules,Sample Pharma B,30.00,28.00,19.88,27.25,74,no
+Sample Arogya Ceftri,Ceftriaxone,500 mg,Injection,Pre-filled syringe,Sample Pharma B,53.00,48.00,31.08,45.88,69,yes
+Sample Sample Domp,Domperidone,10 mg,Capsule,Strip of 10 capsules,Sample Care Labs,26.00,24.00,18.21,23.34,4,yes
+Sample Neev Alben,Albendazole,400 mg,Capsule,Strip of 15 capsules,Sample Care Labs,31.00,30.00,21.61,26.82,95,yes
+Sample Arogya AmbroG,Ambroxol + Guaifenesin,30 mg/5 ml,Syrup,60 ml bottle,Sample Pharma F,89.00,0,60.02,76.40,41,no
+Sample Salbu Gold,Salbutamol,2.5 mg/2.5 ml,Sachet,21 g sachet,Sample Pharma G,107.00,101.00,77.01,99.72,0,yes
+Sample Apex Aspi,Aspirin,150 mg,Tablet,Strip of 6 tablets,Sample Pharma G,22.00,0,15.10,20.76,29,yes
+Sample Nova Metf,Metformin,850 mg,Capsule,Strip of 10 capsules,Sample Pharma E,52.00,0,32.83,45.42,124,yes
+Sample Povi Pro,Povidone Iodine,10%,Ointment,20 g tube,Sample Pharma B,51.00,0,33.83,42.35,27,no
+Sample Zen Levocet,Levocetirizine,10 mg,Capsule,Strip of 10 capsules,Sample Pharma A,73.00,0,42.79,67.20,10,yes
+Sample Jyoti Thyro,Levothyroxine,50 mcg,Capsule,Strip of 10 capsules,Sample Pharma A,182.00,159.00,131.03,171.14,98,yes
+Sample Ceftri Pro,Ceftriaxone,500 mg,Injection,Ampoule,Sample Pharma C,75.00,66.00,44.16,64.99,62,yes
+Sample Zinc Forte,Zinc Sulphate,20 mg,Tablet,Strip of 6 tablets,Sample Pharma F,30.00,27.00,19.57,26.60,0,no
+Sample Dexa Prime,Dexamethasone,4 mg/ml,IV Infusion,100 ml bottle,Sample Pharma B,22.00,20.00,15.16,19.64,19,yes
+Sample Ceftri SR,Ceftriaxone,500 mg,Injection,Vial,Sample Pharma F,109.00,97.00,71.62,91.83,43,yes
+Sample MoxiEye MD,Moxifloxacin Eye Drops,0.5%,Drops,10 ml bottle,Sample Pharma F,138.00,130.00,97.45,116.29,119,yes
+Sample OfloOZ ER,Ofloxacin + Ornidazole,200 mg + 500 mg,Tablet,Strip of 6 tablets,Sample Pharma D,127.00,0,82.39,118.39,44,yes
+Sample Zen Domp,Domperidone,10 mg,Capsule,Strip of 15 capsules,Sample Pharma B,32.00,28.00,19.34,29.51,62,yes
+Sample Arogya CMC,Carboxymethylcellulose Drops,0.5%,Drops,10 ml bottle,Sample Pharma A,170.00,156.00,102.24,149.36,100,no
+Sample Heal VitB,Vitamin B Complex,Standard,Capsule,Strip of 10 capsules,Sample Pharma E,41.00,0,24.25,37.13,10,no
+Sample CalD Forte,Calcium + Vitamin D3,500 mg + 250 IU,Tablet,Strip of 10 tablets,Sample Lifesciences,122.00,116.00,87.18,115.38,35,no
+Sample Sample SilvS,Silver Sulfadiazine,1%,Gel,20 g tube,Sample Pharma B,82.00,0,54.41,69.94,19,no
+Sample AmoxClav Max,Amoxicillin + Clavulanic Acid,1.2 g,Capsule,Strip of 15 capsules,Sample Pharma D,153.00,0,105.72,141.27,124,yes
+Sample Tru CalD,Calcium + Vitamin D3,500 mg + 250 IU,Tablet,Strip of 10 tablets,Sample Meditech,115.00,107.00,75.92,96.49,80,no
+Sample Zinc Care,Zinc Sulphate,20 mg,Capsule,Strip of 10 capsules,Sample Lifesciences,54.00,52.00,36.81,50.03,1,no
+Sample Furo Gold,Furosemide,40 mg,Capsule,Strip of 15 capsules,Sample Pharma B,26.00,0,17.00,22.48,0,yes
+Sample Omez SR,Omeprazole,20 mg,Tablet,Strip of 6 tablets,Sample Pharma E,82.00,0,52.07,73.60,41,yes
+Sample Cure AmoxClav,Amoxicillin + Clavulanic Acid,375 mg,Tablet,Strip of 10 tablets,Sample Pharma E,167.00,0,118.83,144.06,107,yes
+Sample Diclo Safe,Diclofenac,75 mg,Tablet,Strip of 6 tablets,Sample Care Labs,57.00,54.00,38.42,52.50,0,no
+Sample Diclo Safe,Diclofenac,75 mg,Tablet,Strip of 10 tablets,Sample Pharma G,68.00,0,41.07,63.05,5,no
+Sample Glime Kid,Glimepiride,1 mg,Capsule,Strip of 10 capsules,Sample Meditech,116.00,109.00,75.05,107.80,125,yes
+Sample Life Lactu,Lactulose,10 g/15 ml,Suspension,100 ml bottle,Sample Pharma G,122.00,0,83.41,107.24,0,no
+Sample Mero Max,Meropenem,500 mg,IV Infusion,500 ml bottle,Sample Pharma B,451.00,390.00,322.03,411.93,4,yes
+Sample Cure Diclo,Diclofenac,1%,Capsule,Strip of 10 capsules,Sample Care Labs,34.00,31.00,21.16,29.18,113,no
+Sample Sample Losar,Losartan,50 mg,Capsule,Strip of 15 capsules,Sample Care Labs,63.00,59.00,37.09,53.30,0,yes
+Sample Apex Dexa,Dexamethasone,4 mg/ml,Injection,Pre-filled syringe,Sample Pharma A,17.00,15.00,11.01,15.99,7,yes
+Sample Sucra DS,Sucralfate,1 g/5 ml,Suspension,60 ml bottle,Sample Pharma F,177.00,168.00,103.29,162.09,22,yes
+Sample MontLC Relief,Montelukast + Levocetirizine,10 mg + 5 mg,Tablet,Strip of 10 tablets,Sample Pharma D,128.00,0,81.83,110.11,1,yes
+Sample Apex IronA,Ferrous Ascorbate,100 mg,Tablet,Strip of 10 tablets,Sample Pharma F,89.00,80.00,55.91,73.70,72,no
+Sample Bude DS,Budesonide,0.5 mg/2 ml,Inhaler,200 MD inhaler,Sample Care Labs,310.00,277.00,214.37,284.62,125,yes
+Sample Tru Amlo,Amlodipine,10 mg,Tablet,Strip of 10 tablets,Sample Care Labs,65.00,58.00,43.61,53.79,99,yes
+Sample Alben MD,Albendazole,200 mg/5 ml,Tablet,Strip of 10 tablets,Sample Pharma F,36.00,34.00,24.83,30.36,0,yes
+Sample Terbi Safe,Terbinafine,1%,Cream,15 g tube,Sample Pharma C,175.00,167.00,108.37,163.75,0,yes
+Sample Tru MoxiEye,Moxifloxacin Eye Drops,0.5%,Drops,10 ml bottle,Sample Pharma D,209.00,191.00,145.38,191.01,0,yes
+Sample Folic Fast,Folic Acid,5 mg,Tablet,Strip of 10 tablets,Sample Pharma B,25.00,22.00,17.00,22.40,8,no
+Sample Nova Metro,Metronidazole,400 mg,Capsule,Strip of 15 capsules,Sample Lifesciences,35.00,0,24.67,32.24,90,yes
+Sample Cure CMC,Carboxymethylcellulose Drops,0.5%,Inhaler,200 MD inhaler,Sample Pharma C,177.00,160.00,122.92,163.56,94,no
+Sample Levocet Gold,Levocetirizine,10 mg,Tablet,Strip of 6 tablets,Sample Pharma F,47.00,42.00,32.74,40.41,0,yes
+Sample Apex Beta,Betamethasone,0.05%,Ointment,20 g tube,Sample Pharma D,49.00,46.00,32.14,41.81,36,yes
+Sample Nova Alben,Albendazole,400 mg,Tablet,Strip of 15 tablets,Sample Pharma E,22.00,20.00,14.29,19.79,116,yes
+Sample Kaveri Panto,Pantoprazole,20 mg,Capsule,Strip of 15 capsules,Sample Meditech,100.00,88.00,58.42,91.63,2,yes
+Sample NS SR,Normal Saline 0.9%,500 ml,IV Infusion,500 ml bottle,Sample Care Labs,53.00,46.00,30.94,44.62,137,yes
+Sample Omez ER,Omeprazole,40 mg,Tablet,Strip of 15 tablets,Sample Pharma C,71.00,0,45.39,67.00,62,yes
+Sample Diclo SR,Diclofenac,1%,Capsule,Strip of 15 capsules,Sample Care Labs,43.00,0,26.00,40.53,0,no
+Sample Sample CMC,Carboxymethylcellulose Drops,0.5%,Drops,10 ml bottle,Sample Pharma F,131.00,118.00,92.90,120.97,40,no
+Sample Metf ER,Metformin,850 mg,Capsule,Strip of 15 capsules,Sample Pharma C,56.00,48.00,38.20,52.91,0,yes
+Sample Kaveri Povi,Povidone Iodine,5%,Gel,30 g tube,Sample Pharma G,64.00,58.00,41.46,57.51,124,no
+Sample Med MoxiEye,Moxifloxacin Eye Drops,0.5%,Sachet,1 g sachet,Sample Meditech,205.00,181.00,136.47,174.56,75,yes
+Sample Apex Levocet,Levocetirizine,10 mg,Tablet,Strip of 15 tablets,Sample Meditech,53.00,49.00,36.99,46.97,9,yes
+Sample Well MoxiEye,Moxifloxacin Eye Drops,0.5%,Inhaler,200 MD inhaler,Sample Lifesciences,207.00,191.00,133.60,191.98,86,yes
+Sample Levocet Plus,Levocetirizine,5 mg,Capsule,Strip of 15 capsules,Sample Pharma F,56.00,51.00,33.74,48.12,58,yes
+Sample Cure Keto,Ketoconazole,2%,Cream,15 g tube,Sample Pharma G,112.00,99.00,80.34,105.57,81,no
+Sample Apex AcecloP,Aceclofenac + Paracetamol,100 mg + 325 mg,Tablet,Strip of 10 tablets,Sample Pharma C,58.00,52.00,41.19,54.40,69,yes
+Sample IronA Gold,Ferrous Ascorbate,100 mg,Tablet,Strip of 6 tablets,Sample Pharma C,164.00,145.00,100.55,135.73,11,no
+Sample Sucra DS,Sucralfate,1 g/5 ml,Suspension,60 ml bottle,Sample Pharma A,130.00,113.00,85.89,112.93,31,yes
+Sample Neev Atorva,Atorvastatin,20 mg,Capsule,Strip of 10 capsules,Sample Care Labs,140.00,123.00,93.83,127.09,0,yes
+Sample Zen VitC,Vitamin C,500 mg,Capsule,Strip of 15 capsules,Sample Pharma G,34.00,0,21.05,31.74,7,no
+Sample Med AmbroG,Ambroxol + Guaifenesin,30 mg/5 ml,Syrup,60 ml bottle,Sample Pharma C,90.00,0,63.35,83.82,21,no
+Sample Life Ceftri,Ceftriaxone,500 mg,IV Infusion,500 ml bottle,Sample Pharma B,98.00,0,63.47,87.10,24,yes
+Sample Lactu Prime,Lactulose,10 g/15 ml,Syrup,170 ml bottle,Sample Pharma B,184.00,163.00,112.77,169.63,45,no
+Sample Life Lactu,Lactulose,10 g/15 ml,Syrup,60 ml bottle,Sample Pharma C,170.00,147.00,100.09,155.11,42,no
+Sample Sample Metro,Metronidazole,400 mg,Capsule,Strip of 10 capsules,Sample Pharma A,37.00,33.00,22.52,35.01,31,yes
+Sample Metf Prime,Metformin,1000 mg,Capsule,Strip of 15 capsules,Sample Pharma F,44.00,41.00,26.71,41.57,105,yes
+Sample Nova Thyro,Levothyroxine,75 mcg,Capsule,Strip of 15 capsules,Sample Pharma F,159.00,146.00,103.65,150.98,84,yes
+Sample Sample Panto,Pantoprazole,20 mg,Tablet,Strip of 10 tablets,Sample Pharma D,103.00,92.00,65.64,95.84,0,yes
+Sample Nova Alben,Albendazole,200 mg/5 ml,Tablet,Strip of 10 tablets,Sample Pharma D,23.00,22.00,15.95,21.18,11,yes
+Sample Kaveri MoxiEye,Moxifloxacin Eye Drops,0.5%,Drops,10 ml bottle,Sample Pharma A,114.00,0,77.36,107.96,0,yes
+Sample Beta Prime,Betamethasone,0.05%,Gel,20 g tube,Sample Care Labs,70.00,0,46.53,64.84,119,yes
+Sample Sample Rabe,Rabeprazole,20 mg,Capsule,Strip of 10 capsules,Sample Pharma A,99.00,86.00,63.43,83.77,12,yes
+Sample Jyoti AmoxClav,Amoxicillin + Clavulanic Acid,625 mg,Tablet,Strip of 6 tablets,Sample Pharma E,199.00,174.00,127.96,165.12,130,yes
+Sample AmoxClav DS,Amoxicillin + Clavulanic Acid,625 mg,Capsule,Strip of 15 capsules,Sample Pharma A,193.00,173.00,112.47,173.43,130,yes
+Sample Mero SR,Meropenem,500 mg,Injection,Ampoule,Sample Pharma C,739.00,671.00,439.02,681.28,13,yes
+Sample Nova Losar,Losartan,25 mg,Tablet,Strip of 10 tablets,Sample Pharma B,68.00,60.00,42.62,63.74,0,yes
+Sample Cetz Gold,Cetirizine,10 mg,Capsule,Strip of 10 capsules,Sample Lifesciences,25.00,22.00,16.97,21.76,97,no
+Sample Med MontLC,Montelukast + Levocetirizine,10 mg + 5 mg,Tablet,Strip of 15 tablets,Sample Pharma E,182.00,166.00,123.70,154.01,93,yes
+Sample Jyoti Folic,Folic Acid,5 mg,Tablet,Strip of 15 tablets,Sample Meditech,17.00,16.00,10.90,15.35,46,no
+Sample Jyoti Diclo,Diclofenac,50 mg,Tablet,Strip of 10 tablets,Sample Pharma B,69.00,60.00,41.69,62.45,49,no
+Sample Dexa MD,Dexamethasone,4 mg/ml,IV Infusion,500 ml bottle,Sample Lifesciences,20.00,19.00,12.53,16.70,119,yes
+Sample Neev Furo,Furosemide,40 mg,Capsule,Strip of 15 capsules,Sample Pharma A,27.00,26.00,15.84,23.01,127,yes
+Sample Diclo Relief,Diclofenac,75 mg,Tablet,Strip of 10 tablets,Sample Pharma E,46.00,40.00,31.64,39.64,0,no
+Sample Aspi Fast,Aspirin,75 mg,Capsule,Strip of 10 capsules,Sample Lifesciences,15.00,0,10.48,12.48,122,yes
+Sample Dexa Plus,Dexamethasone,4 mg/ml,IV Infusion,100 ml bottle,Sample Pharma D,26.00,24.00,17.90,22.64,0,yes
+Sample Apex Furo,Furosemide,40 mg,Capsule,Strip of 10 capsules,Sample Meditech,24.00,23.00,14.95,22.76,119,yes
+Sample MoxiEye Prime,Moxifloxacin Eye Drops,0.5%,Inhaler,200 MD inhaler,Sample Pharma G,193.00,174.00,117.64,163.12,0,yes
+Sample Kaveri Omez,Omeprazole,20 mg,Tablet,Strip of 6 tablets,Sample Lifesciences,50.00,0,31.73,44.53,124,yes
+Sample Kaveri IronA,Ferrous Ascorbate,100 mg,Tablet,Strip of 10 tablets,Sample Pharma D,147.00,135.00,89.11,139.30,82,no
+Sample Nova PipTazo,Piperacillin + Tazobactam,4.5 g,Injection,Pre-filled syringe,Sample Pharma E,239.00,214.00,140.59,214.90,27,yes
+Sample Cure ORS,Oral rehydration salts,21 g,Inhaler,200 MD inhaler,Sample Lifesciences,25.00,23.00,16.51,23.33,0,no
+Sample Neev Rosu,Rosuvastatin,20 mg,Tablet,Strip of 15 tablets,Sample Pharma E,120.00,115.00,80.96,102.20,63,yes
+Sample Cure ORS,Oral rehydration salts,4.2 g,Inhaler,200 MD inhaler,Sample Lifesciences,31.00,27.00,18.69,28.69,0,no
+Sample Bude Max,Budesonide,200 mcg,Sachet,21 g sachet,Sample Meditech,222.00,195.00,128.79,200.53,68,yes
+Sample ORS Relief,Oral rehydration salts,21 g,Sachet,21 g sachet,Sample Meditech,23.00,22.00,14.57,20.23,46,no
+Sample Med Clopi,Clopidogrel,75 mg,Tablet,Strip of 10 tablets,Sample Meditech,89.00,81.00,56.19,76.53,0,yes
+Sample Rosu MD,Rosuvastatin,5 mg,Capsule,Strip of 15 capsules,Sample Pharma D,111.00,96.00,66.20,102.55,42,yes
+Sample Kaveri Zinc,Zinc Sulphate,50 mg,Tablet,Strip of 10 tablets,Sample Pharma C,52.00,0,33.51,43.61,0,no
+Sample Tru VitC,Vitamin C,500 mg,Tablet,Strip of 6 tablets,Sample Pharma B,25.00,0,15.46,21.03,47,no
+Sample Povi MD,Povidone Iodine,10%,Gel,30 g tube,Sample Care Labs,70.00,0,44.44,65.77,106,no
+Sample Tru ORS 90,Oral rehydration salts,4.2 g,Sachet,21 g sachet,Sample Care Labs,29.00,26.00,20.71,24.81,113,no
+Sample Povi Forte 91,Povidone Iodine,10%,Cream,30 g tube,Sample Pharma A,71.00,65.00,46.65,65.42,0,no
+Sample Sample NS 81,Normal Saline 0.9%,500 ml,IV Infusion,100 ml bottle,Sample Pharma F,51.00,0,33.86,46.57,114,yes
+Sample Neev CMC 23,Carboxymethylcellulose Drops,0.5%,Drops,15 ml bottle,Sample Pharma A,141.00,135.00,84.97,118.10,122,no
+Sample Sample Clopi 44,Clopidogrel,75 mg,Capsule,Strip of 10 capsules,Sample Pharma G,119.00,111.00,70.83,105.19,112,yes
+Sample Doxy DS 79,Doxycycline,100 mg,Capsule,Strip of 15 capsules,Sample Meditech,97.00,84.00,65.83,81.15,73,yes
+Sample Zen Azi 50,Azithromycin,250 mg,Capsule,Strip of 15 capsules,Sample Pharma B,101.00,95.00,67.77,86.70,6,yes
+Sample Neev Ondan 67,Ondansetron,8 mg,Capsule,Strip of 10 capsules,Sample Pharma F,86.00,0,52.82,78.74,119,yes
+Sample ORS Kid 84,Oral rehydration salts,21 g,Sachet,1 g sachet,Sample Pharma C,32.00,30.00,19.96,26.34,0,no
+Sample Terbi SR 98,Terbinafine,1%,Cream,30 g tube,Sample Pharma D,147.00,129.00,87.02,137.00,120,yes
+Sample Diclo Max 46,Diclofenac,50 mg,Capsule,Strip of 10 capsules,Sample Pharma D,60.00,56.00,42.91,52.85,93,no
+Sample MontLC Max 77,Montelukast + Levocetirizine,10 mg + 5 mg,Capsule,Strip of 10 capsules,Sample Pharma A,140.00,134.00,99.00,123.61,117,yes
+Sample Mero Forte 80,Meropenem,1 g,Injection,Pre-filled syringe,Sample Pharma G,541.00,513.00,383.23,463.71,0,yes
+Sample RL Prime 58,Ringer Lactate,500 ml,Injection,Pre-filled syringe,Sample Pharma E,56.00,0,39.40,52.40,15,yes
+Sample Nova NS 41,Normal Saline 0.9%,100 ml,Injection,Vial,Sample Lifesciences,53.00,0,36.18,49.63,35,yes
+Sample PipTazo Plus 59,Piperacillin + Tazobactam,4.5 g,Injection,Ampoule,Sample Pharma D,305.00,263.00,205.16,252.60,111,yes
+Sample Nova ORS 70,Oral rehydration salts,4.2 g,Inhaler,200 MD inhaler,Sample Lifesciences,17.00,16.00,12.09,15.38,119,no
+Sample Nova Alben 28,Albendazole,400 mg,Tablet,Strip of 10 tablets,Sample Meditech,38.00,34.00,25.63,31.61,138,yes
+Sample Well Omez 14,Omeprazole,40 mg,Capsule,Strip of 15 capsules,Sample Lifesciences,82.00,0,57.96,74.79,69,yes
+Sample Neev Ceftri 69,Ceftriaxone,2 g,Injection,Pre-filled syringe,Sample Pharma C,102.00,89.00,61.27,95.38,0,yes
+Sample Tru IronA 28,Ferrous Ascorbate,100 mg,Tablet,Strip of 15 tablets,Sample Care Labs,160.00,145.00,114.35,132.92,0,no
+Sample Lactu SR 76,Lactulose,10 g/15 ml,Syrup,100 ml bottle,Sample Pharma C,226.00,217.00,153.04,203.39,0,no
+Sample Tru AcecloP 38,Aceclofenac + Paracetamol,100 mg + 325 mg,Capsule,Strip of 15 capsules,Sample Pharma G,45.00,41.00,30.63,38.66,69,yes
+Sample Ondan Safe 30,Ondansetron,4 mg,Tablet,Strip of 10 tablets,Sample Pharma F,53.00,48.00,30.86,48.75,56,yes
+Sample Arogya ORS 28,Oral rehydration salts,21 g,Inhaler,200 MD inhaler,Sample Pharma A,29.00,27.00,19.58,24.23,57,no
+Sample Kaveri MoxiEye 58,Moxifloxacin Eye Drops,0.5%,Sachet,1 g sachet,Sample Pharma E,148.00,138.00,106.12,128.15,104,yes
+Sample Arogya RL 93,Ringer Lactate,500 ml,Injection,Vial,Sample Lifesciences,35.00,32.00,21.95,29.13,0,yes
+Sample Ibu ER 78,Ibuprofen,200 mg,Capsule,Strip of 15 capsules,Sample Care Labs,28.00,0,16.86,23.52,22,no
+Sample Neev Omez 48,Omeprazole,40 mg,Tablet,Strip of 15 tablets,Sample Meditech,67.00,58.00,41.53,62.36,4,yes
+Sample Arogya IronA 48,Ferrous Ascorbate,100 mg,Tablet,Strip of 15 tablets,Sample Lifesciences,89.00,0,63.46,78.48,114,no
+Sample Ibu Plus 88,Ibuprofen,200 mg,Capsule,Strip of 10 capsules,Sample Meditech,34.00,30.00,21.35,31.80,95,no
+Sample Well Losar 37,Losartan,50 mg,Tablet,Strip of 6 tablets,Sample Lifesciences,88.00,83.00,57.46,81.35,136,yes
+Sample Rabe Forte 84,Rabeprazole,20 mg,Tablet,Strip of 6 tablets,Sample Care Labs,110.00,0,71.38,103.32,123,yes
+Sample Sample RL 83,Ringer Lactate,500 ml,Injection,Ampoule,Sample Pharma D,51.00,0,35.33,47.24,39,yes
+Sample Terbi Relief 53,Terbinafine,1%,Ointment,20 g tube,Sample Meditech,146.00,136.00,92.97,132.13,33,yes
+Sample Rabe Care 90,Rabeprazole,20 mg,Capsule,Strip of 10 capsules,Sample Pharma B,75.00,68.00,47.87,66.13,92,yes
+Sample Kaveri Ceftri 50,Ceftriaxone,2 g,Injection,Vial,Sample Pharma C,101.00,91.00,66.83,95.51,57,yes
+Sample Neev AmoxClav 88,Amoxicillin + Clavulanic Acid,625 mg,Capsule,Strip of 10 capsules,Sample Pharma B,142.00,128.00,91.71,132.87,49,yes
+Sample Para ER 54,Paracetamol,650 mg,Tablet,Strip of 10 tablets,Sample Pharma D,18.00,16.00,11.69,16.04,59,no
+Sample Ibu MD 48,Ibuprofen,400 mg,Capsule,Strip of 10 capsules,Sample Pharma G,42.00,0,27.91,36.16,0,no
+Sample Furo Pro 66,Furosemide,40 mg,Capsule,Strip of 15 capsules,Sample Pharma C,35.00,31.00,21.18,31.73,0,yes
+Sample Apex IronA 37,Ferrous Ascorbate,100 mg,Capsule,Strip of 15 capsules,Sample Pharma D,163.00,0,113.81,136.92,54,no
+Sample Cure Omez 98,Omeprazole,40 mg,Capsule,Strip of 10 capsules,Sample Pharma E,50.00,0,29.90,45.58,113,yes
+Sample Glime Plus 12,Glimepiride,2 mg,Tablet,Strip of 6 tablets,Sample Pharma F,100.00,91.00,58.53,91.90,6,yes
+Sample Aspi Care 74,Aspirin,150 mg,Tablet,Strip of 15 tablets,Sample Lifesciences,28.00,26.00,19.11,23.21,85,yes
+Sample Apex Levocet 49,Levocetirizine,5 mg,Tablet,Strip of 15 tablets,Sample Pharma B,51.00,0,29.92,41.89,43,yes
+Sample Glime Fast 91,Glimepiride,4 mg,Tablet,Strip of 10 tablets,Sample Pharma D,68.00,0,39.67,57.74,46,yes
+Sample Neev SilvS 58,Silver Sulfadiazine,1%,Cream,15 g tube,Sample Care Labs,130.00,117.00,76.72,121.44,27,no
+Sample Surya AcecloP 58,Aceclofenac + Paracetamol,100 mg + 325 mg,Capsule,Strip of 10 capsules,Sample Pharma C,91.00,0,56.22,77.77,0,yes
+Sample Rabe DS 31,Rabeprazole,20 mg,Capsule,Strip of 10 capsules,Sample Care Labs,77.00,73.00,52.21,66.32,48,yes
+Sample Levocet Relief 35,Levocetirizine,10 mg,Capsule,Strip of 10 capsules,Sample Pharma A,70.00,61.00,47.01,65.68,107,yes
+Sample Apex Lactu 79,Lactulose,10 g/15 ml,Suspension,100 ml bottle,Sample Pharma F,171.00,161.00,116.01,152.95,75,no
+Sample Arogya Beta 92,Betamethasone,0.05%,Gel,30 g tube,Sample Care Labs,51.00,48.00,31.70,46.80,120,yes
+Sample Well IronA 82,Ferrous Ascorbate,100 mg,Capsule,Strip of 15 capsules,Sample Pharma D,123.00,0,81.53,112.80,79,no
+Sample Beta Kid 72,Betamethasone,0.1%,Ointment,10 g tube,Sample Pharma E,64.00,58.00,37.48,55.70,0,yes
+Sample Bude DS 69,Budesonide,0.5 mg/2 ml,Inhaler,200 MD inhaler,Sample Pharma C,171.00,160.00,108.69,151.00,0,yes
+Sample Kaveri Omez 99,Omeprazole,20 mg,Capsule,Strip of 15 capsules,Sample Care Labs,59.00,51.00,40.10,53.66,95,yes
+Sample Neev Dexa 72,Dexamethasone,4 mg/ml,Injection,Vial,Sample Pharma D,16.00,14.00,11.30,14.69,0,yes
+Sample Jyoti SilvS 70,Silver Sulfadiazine,1%,Gel,30 g tube,Sample Lifesciences,119.00,0,77.09,99.47,123,no
+Sample Apex Domp 13,Domperidone,10 mg,Tablet,Strip of 10 tablets,Sample Meditech,41.00,36.00,24.48,38.50,132,yes
+Sample Atorva Prime 36,Atorvastatin,10 mg,Capsule,Strip of 15 capsules,Sample Pharma D,131.00,119.00,82.44,121.67,132,yes
+Sample AmoxClav ER 98,Amoxicillin + Clavulanic Acid,1.2 g,Tablet,Strip of 15 tablets,Sample Pharma B,280.00,243.00,164.18,235.15,120,yes
+Sample Well Povi 43,Povidone Iodine,10%,Cream,15 g tube,Sample Pharma G,99.00,87.00,70.23,92.42,81,no
+Sample Mero SR 94,Meropenem,500 mg,Injection,Ampoule,Sample Pharma B,607.00,568.00,357.59,509.21,3,yes
+Sample Tru Lactu 38,Lactulose,10 g/15 ml,Suspension,60 ml bottle,Sample Pharma C,222.00,206.00,138.80,199.70,44,no
+Sample Neev VitC 87,Vitamin C,500 mg,Tablet,Strip of 6 tablets,Sample Pharma F,53.00,0,37.71,46.88,101,no
+Sample Heal Azi 86,Azithromycin,100 mg/5 ml,Capsule,Strip of 15 capsules,Sample Pharma E,103.00,89.00,74.12,88.42,130,yes
+Sample Bude ER 75,Budesonide,0.5 mg/2 ml,Drops,10 ml bottle,Sample Pharma D,219.00,0,144.39,191.59,13,yes
+Sample Para Pro 97,Paracetamol,650 mg,Capsule,Strip of 15 capsules,Sample Pharma B,15.00,13.00,10.41,13.54,9,no
+Sample Cipro SR 27,Ciprofloxacin,500 mg,Capsule,Strip of 15 capsules,Sample Pharma B,74.00,69.00,43.92,69.27,106,yes
+Sample Tru Amlo 32,Amlodipine,5 mg,Capsule,Strip of 10 capsules,Sample Pharma E,50.00,46.00,31.40,41.39,128,yes
+Sample Cipro MD 58,Ciprofloxacin,500 mg,Tablet,Strip of 10 tablets,Sample Pharma F,43.00,0,26.81,39.54,64,yes
+Sample Clopi SR 46,Clopidogrel,75 mg,Capsule,Strip of 15 capsules,Sample Pharma E,93.00,0,54.08,79.42,84,yes
+Sample Ceftri Prime 81,Ceftriaxone,500 mg,Injection,Vial,Sample Meditech,87.00,77.00,61.42,81.73,44,yes
+Sample Keto Safe 95,Ketoconazole,2%,Ointment,20 g tube,Sample Pharma B,80.00,76.00,49.73,67.93,0,no
+Sample Cure NS 91,Normal Saline 0.9%,100 ml,Injection,Vial,Sample Pharma D,56.00,51.00,37.84,47.63,14,yes
+Sample Atorva Safe 35,Atorvastatin,10 mg,Capsule,Strip of 10 capsules,Sample Pharma D,112.00,103.00,76.46,100.07,127,yes
+Sample Alben Gold 84,Albendazole,200 mg/5 ml,Capsule,Strip of 15 capsules,Sample Pharma E,35.00,31.00,20.73,29.78,6,yes
+Sample Terbi Max 18,Terbinafine,250 mg,Ointment,10 g tube,Sample Pharma B,145.00,0,98.60,124.96,0,yes
+Sample Levocet Gold 19,Levocetirizine,5 mg,Capsule,Strip of 10 capsules,Sample Pharma F,51.00,45.00,30.57,44.17,0,yes
+Sample Neev Beta 74,Betamethasone,0.1%,Cream,30 g tube,Sample Pharma B,64.00,0,43.73,59.71,90,yes
+Sample Sample Cetz 32,Cetirizine,5 mg,Tablet,Strip of 10 tablets,Sample Pharma A,31.00,28.00,19.99,26.13,24,no
+Sample Well Mero 67,Meropenem,500 mg,IV Infusion,500 ml bottle,Sample Pharma F,427.00,0,278.59,366.67,110,yes
+Sample Cure Ondan 73,Ondansetron,4 mg,Tablet,Strip of 10 tablets,Sample Pharma F,75.00,66.00,44.27,65.16,0,yes
+Sample Thyro Kid 18,Levothyroxine,75 mcg,Tablet,Strip of 15 tablets,Sample Pharma A,176.00,167.00,122.08,153.91,7,yes
+Sample Sucra Relief 34,Sucralfate,1 g/5 ml,Suspension,60 ml bottle,Sample Pharma E,221.00,207.00,139.11,194.52,122,yes
+Sample Life Telmi 37,Telmisartan,40 mg,Tablet,Strip of 15 tablets,Sample Care Labs,95.00,90.00,64.81,78.52,68,yes
+Sample Cetz Max 71,Cetirizine,5 mg,Capsule,Strip of 15 capsules,Sample Pharma C,38.00,0,22.24,35.68,52,no
+Sample Amlo Max 91,Amlodipine,5 mg,Capsule,Strip of 10 capsules,Sample Lifesciences,30.00,26.00,18.01,26.67,51,yes
+Sample Med PipTazo 94,Piperacillin + Tazobactam,4.5 g,Injection,Pre-filled syringe,Sample Pharma A,293.00,0,188.48,254.20,46,yes
+Sample Neev Atorva 67,Atorvastatin,40 mg,Capsule,Strip of 15 capsules,Sample Pharma B,147.00,0,98.84,121.46,139,yes
+Sample Apex Doxy 19,Doxycycline,100 mg,Capsule,Strip of 10 capsules,Sample Lifesciences,72.00,64.00,47.79,64.92,31,yes
+Sample Well Rosu 85,Rosuvastatin,10 mg,Capsule,Strip of 15 capsules,Sample Care Labs,137.00,120.00,95.33,122.68,83,yes
+Sample Clopi Prime 60,Clopidogrel,75 mg,Tablet,Strip of 15 tablets,Sample Lifesciences,142.00,135.00,98.64,126.16,96,yes
+Sample Med Bude 32,Budesonide,0.5 mg/2 ml,Sachet,21 g sachet,Sample Pharma G,211.00,0,136.13,187.64,0,yes
+Sample Lactu ER 99,Lactulose,10 g/15 ml,Suspension,100 ml bottle,Sample Lifesciences,125.00,112.00,89.90,107.77,20,no
+Sample Jyoti CMC 76,Carboxymethylcellulose Drops,0.5%,Inhaler,200 MD inhaler,Sample Pharma G,178.00,170.00,113.25,151.53,37,no
+Sample Metro DS 93,Metronidazole,400 mg,Capsule,Strip of 15 capsules,Sample Pharma A,34.00,31.00,24.01,28.85,0,yes
+Sample Amlo Plus 74,Amlodipine,10 mg,Capsule,Strip of 10 capsules,Sample Pharma F,60.00,54.00,42.04,53.00,88,yes
+Sample Diclo Prime 87,Diclofenac,50 mg,Capsule,Strip of 10 capsules,Sample Pharma B,41.00,38.00,28.78,37.44,0,no
+Sample Diclo SR 59,Diclofenac,1%,Tablet,Strip of 6 tablets,Sample Care Labs,66.00,0,45.00,56.36,99,no
+Sample Kaveri Doxy 76,Doxycycline,100 mg,Tablet,Strip of 15 tablets,Sample Pharma F,72.00,63.00,43.36,59.07,0,yes
+Sample Cure Atorva 76,Atorvastatin,40 mg,Capsule,Strip of 15 capsules,Sample Lifesciences,103.00,95.00,62.73,93.38,0,yes
+Sample Alben Care 55,Albendazole,200 mg/5 ml,Tablet,Strip of 6 tablets,Sample Meditech,32.00,30.00,20.04,29.84,43,yes
+Sample Para ER 50,Paracetamol,325 mg,Capsule,Strip of 15 capsules,Sample Pharma F,31.00,29.00,19.90,28.96,58,no
+Sample Mero Fast 10,Meropenem,500 mg,Injection,Vial,Sample Pharma A,358.00,317.00,227.22,312.00,0,yes
+Sample Well Metf 48,Metformin,1000 mg,Tablet,Strip of 15 tablets,Sample Lifesciences,48.00,0,32.05,40.00,0,yes
+Sample Nova Panto 96,Pantoprazole,40 mg,Tablet,Strip of 10 tablets,Sample Pharma F,104.00,94.00,70.21,85.59,114,yes
+Sample Med Metro 34,Metronidazole,200 mg,Capsule,Strip of 15 capsules,Sample Lifesciences,17.00,0,10.19,15.37,0,yes
+Sample RL Gold 11,Ringer Lactate,500 ml,Injection,Vial,Sample Pharma D,33.00,30.00,19.93,27.72,46,yes
+Sample Cure Rabe 29,Rabeprazole,20 mg,Capsule,Strip of 15 capsules,Sample Pharma G,75.00,0,53.02,70.79,136,yes
+Sample Sample Zinc 59,Zinc Sulphate,50 mg,Capsule,Strip of 15 capsules,Sample Meditech,44.00,41.00,27.08,37.12,0,no
+Sample Surya Omez 94,Omeprazole,20 mg,Tablet,Strip of 6 tablets,Sample Pharma G,49.00,44.00,34.79,40.76,118,yes
+Sample Mero SR 73,Meropenem,1 g,Injection,Pre-filled syringe,Sample Care Labs,476.00,426.00,326.54,409.21,0,yes
+Sample Dexa ER 23,Dexamethasone,4 mg/ml,Injection,Vial,Sample Meditech,14.00,13.00,10.04,12.30,57,yes
+Sample Cure Telmi 20,Telmisartan,40 mg,Capsule,Strip of 10 capsules,Sample Lifesciences,105.00,0,70.31,95.64,20,yes
+Sample IronA Max 40,Ferrous Ascorbate,100 mg,Capsule,Strip of 15 capsules,Sample Pharma B,168.00,157.00,97.46,148.43,71,no
+Sample ORS Forte 72,Oral rehydration salts,21 g,Drops,15 ml bottle,Sample Pharma B,35.00,33.00,23.25,33.12,107,no
+Sample Apex AmoxClav 91,Amoxicillin + Clavulanic Acid,1.2 g,Capsule,Strip of 10 capsules,Sample Lifesciences,209.00,181.00,142.03,174.16,126,yes
+Sample Jyoti Lactu 37,Lactulose,10 g/15 ml,Syrup,170 ml bottle,Sample Care Labs,178.00,0,123.42,151.87,47,no
+Sample Keto SR 17,Ketoconazole,2%,Gel,30 g tube,Sample Pharma C,110.00,97.00,64.45,100.19,123,no
+Sample Metf Safe 91,Metformin,1000 mg,Capsule,Strip of 10 capsules,Sample Care Labs,53.00,51.00,36.13,47.94,12,yes
+Sample Folic Relief 85,Folic Acid,5 mg,Tablet,Strip of 6 tablets,Sample Pharma E,16.00,0,9.55,14.35,0,no
+Sample Rosu DS 95,Rosuvastatin,5 mg,Capsule,Strip of 15 capsules,Sample Care Labs,113.00,103.00,70.74,107.19,131,yes
+Sample MoxiEye Forte 79,Moxifloxacin Eye Drops,0.5%,Drops,15 ml bottle,Sample Meditech,121.00,115.00,79.26,110.21,3,yes
+Sample AmoxClav Max 23,Amoxicillin + Clavulanic Acid,375 mg,Capsule,Strip of 15 capsules,Sample Meditech,185.00,0,109.57,165.32,60,yes
+Sample Zinc SR 35,Zinc Sulphate,50 mg,Capsule,Strip of 10 capsules,Sample Care Labs,50.00,48.00,32.24,46.75,92,no
+Sample Heal Aspi 89,Aspirin,75 mg,Tablet,Strip of 10 tablets,Sample Lifesciences,24.00,0,16.22,21.33,0,yes
+Sample Nova Terbi 93,Terbinafine,250 mg,Cream,30 g tube,Sample Meditech,171.00,0,117.42,162.19,23,yes
+Sample Arogya Alben 65,Albendazole,200 mg/5 ml,Capsule,Strip of 10 capsules,Sample Pharma E,32.00,28.00,20.07,30.07,90,yes
+Sample Life AmoxClav 39,Amoxicillin + Clavulanic Acid,625 mg,Tablet,Strip of 15 tablets,Sample Pharma A,291.00,251.00,185.16,263.78,140,yes
+Sample Jyoti Dexa 37,Dexamethasone,4 mg/ml,IV Infusion,100 ml bottle,Sample Care Labs,30.00,26.00,20.46,26.18,80,yes
+Sample Metf SR 10,Metformin,850 mg,Capsule,Strip of 15 capsules,Sample Pharma G,56.00,50.00,34.76,48.71,58,yes
+Sample Doxy Care 47,Doxycycline,100 mg,Tablet,Strip of 15 tablets,Sample Care Labs,77.00,72.00,46.95,73.09,0,yes
+Sample Zen Bude 50,Budesonide,200 mcg,Inhaler,200 MD inhaler,Sample Pharma F,155.00,147.00,95.39,144.82,125,yes
+Sample Zen Furo 79,Furosemide,40 mg,Tablet,Strip of 15 tablets,Sample Pharma E,30.00,28.00,19.23,26.75,109,yes
+Sample Surya Bude 37,Budesonide,200 mcg,Sachet,1 g sachet,Sample Pharma E,292.00,272.00,185.76,273.59,0,yes
+Sample Med OfloOZ 84,Ofloxacin + Ornidazole,200 mg + 500 mg,Capsule,Strip of 15 capsules,Sample Pharma A,145.00,131.00,85.17,134.68,55,yes
+Sample Jyoti Lactu 90,Lactulose,10 g/15 ml,Syrup,60 ml bottle,Sample Pharma E,109.00,0,67.25,99.85,95,no
+Sample Heal Furo 85,Furosemide,40 mg,Tablet,Strip of 6 tablets,Sample Lifesciences,29.00,27.00,18.36,26.26,0,yes
+Sample Lactu Relief 53,Lactulose,10 g/15 ml,Syrup,100 ml bottle,Sample Pharma C,211.00,184.00,137.37,185.94,117,no
+Sample Cipro Pro 69,Ciprofloxacin,250 mg,Capsule,Strip of 10 capsules,Sample Lifesciences,62.00,57.00,37.23,51.11,16,yes
+Sample Tru Terbi 46,Terbinafine,250 mg,Cream,15 g tube,Sample Lifesciences,134.00,124.00,80.92,124.52,128,yes
+Sample Ceftri Safe 80,Ceftriaxone,500 mg,IV Infusion,500 ml bottle,Sample Pharma A,54.00,51.00,37.52,44.49,22,yes
+Sample Jyoti Rabe 78,Rabeprazole,20 mg,Tablet,Strip of 6 tablets,Sample Meditech,112.00,107.00,65.53,103.16,0,yes
+Sample Apex MoxiEye 75,Moxifloxacin Eye Drops,0.5%,Inhaler,200 MD inhaler,Sample Pharma E,165.00,152.00,105.92,154.73,65,yes
+Sample Cefix Safe 95,Cefixime,100 mg,Capsule,Strip of 15 capsules,Sample Care Labs,91.00,79.00,58.59,80.10,92,yes
+Sample Apex ORS 76,Oral rehydration salts,4.2 g,Drops,15 ml bottle,Sample Pharma E,30.00,0,20.01,26.55,87,no
+Sample Sample Amlo 52,Amlodipine,2.5 mg,Tablet,Strip of 15 tablets,Sample Pharma F,61.00,0,39.94,50.45,0,yes
+Sample Furo MD 84,Furosemide,40 mg,Capsule,Strip of 15 capsules,Sample Care Labs,33.00,0,20.00,30.20,7,yes
+Sample NS Max 54,Normal Saline 0.9%,100 ml,Injection,Pre-filled syringe,Sample Pharma C,54.00,51.00,31.56,44.46,127,yes
+Sample Rosu SR 88,Rosuvastatin,20 mg,Tablet,Strip of 6 tablets,Sample Care Labs,117.00,103.00,75.25,108.63,0,yes
+Sample Kaveri MoxiEye 25,Moxifloxacin Eye Drops,0.5%,Drops,15 ml bottle,Sample Pharma A,153.00,146.00,107.96,138.92,59,yes
+Sample Life MontLC 24,Montelukast + Levocetirizine,10 mg + 5 mg,Tablet,Strip of 15 tablets,Sample Lifesciences,164.00,156.00,108.35,141.57,0,yes
+Sample Ibu Kid 25,Ibuprofen,200 mg,Tablet,Strip of 15 tablets,Sample Meditech,45.00,0,31.27,41.64,35,no
+Sample Diclo Plus 84,Diclofenac,1%,Capsule,Strip of 10 capsules,Sample Lifesciences,45.00,42.00,27.49,38.53,47,no
+Sample Furo Care 30,Furosemide,40 mg,Capsule,Strip of 15 capsules,Sample Pharma E,18.00,16.00,12.40,15.60,37,yes
+Sample Life Metro 50,Metronidazole,200 mg,Capsule,Strip of 15 capsules,Sample Pharma A,22.00,0,14.36,20.70,67,yes
+Sample Zinc Prime 51,Zinc Sulphate,50 mg,Tablet,Strip of 6 tablets,Sample Care Labs,57.00,50.00,38.61,48.70,64,no
+Sample Life Atorva 10,Atorvastatin,40 mg,Capsule,Strip of 15 capsules,Sample Pharma E,145.00,134.00,97.58,129.29,67,yes
+Sample Thyro Max 35,Levothyroxine,75 mcg,Tablet,Strip of 10 tablets,Sample Pharma E,168.00,146.00,98.91,148.11,43,yes
+Sample Life Bude 15,Budesonide,0.5 mg/2 ml,Drops,10 ml bottle,Sample Pharma B,239.00,0,168.44,222.61,91,yes
+Sample Mero Gold 90,Meropenem,500 mg,Injection,Pre-filled syringe,Sample Pharma F,626.00,571.00,427.46,546.89,76,yes
+Sample Well Terbi 86,Terbinafine,250 mg,Gel,30 g tube,Sample Care Labs,157.00,149.00,109.86,139.51,38,yes
+Sample Med Zinc 89,Zinc Sulphate,20 mg,Tablet,Strip of 10 tablets,Sample Pharma F,59.00,54.00,39.34,53.98,0,no
+Sample Nova Povi 58,Povidone Iodine,10%,Cream,30 g tube,Sample Pharma E,75.00,0,52.96,69.33,109,no
+Sample MoxiEye ER 95,Moxifloxacin Eye Drops,0.5%,Drops,10 ml bottle,Sample Pharma E,109.00,98.00,76.61,100.84,42,yes
+Sample Cure Glime 60,Glimepiride,1 mg,Capsule,Strip of 15 capsules,Sample Pharma B,72.00,62.00,47.20,61.11,107,yes
+Sample Kaveri Clopi 99,Clopidogrel,75 mg,Tablet,Strip of 15 tablets,Sample Care Labs,127.00,116.00,83.97,118.91,119,yes
+Sample Jyoti Omez 23,Omeprazole,20 mg,Capsule,Strip of 10 capsules,Sample Pharma D,78.00,72.00,53.57,64.81,60,yes
+Sample Apex AmoxClav 18,Amoxicillin + Clavulanic Acid,1.2 g,Tablet,Strip of 15 tablets,Sample Pharma G,288.00,255.00,191.04,254.48,0,yes
+Sample Nova Clopi 86,Clopidogrel,75 mg,Tablet,Strip of 6 tablets,Sample Pharma C,103.00,92.00,64.11,90.09,136,yes
+Sample Zen Ondan 32,Ondansetron,8 mg,Tablet,Strip of 10 tablets,Sample Pharma D,53.00,49.00,33.60,45.47,97,yes
+Sample Kaveri VitC 11,Vitamin C,500 mg,Tablet,Strip of 6 tablets,Sample Pharma B,41.00,38.00,27.13,33.97,128,no
+Sample AmbroG MD 12,Ambroxol + Guaifenesin,30 mg/5 ml,Syrup,170 ml bottle,Sample Pharma F,76.00,65.00,46.03,66.22,82,no
+Sample Heal Keto 77,Ketoconazole,2%,Cream,30 g tube,Sample Meditech,116.00,0,75.08,107.45,0,no
+Sample Keto Prime 15,Ketoconazole,2%,Gel,30 g tube,Sample Care Labs,77.00,0,50.37,70.56,60,no
+Sample Panto Relief 29,Pantoprazole,20 mg,Capsule,Strip of 10 capsules,Sample Lifesciences,82.00,72.00,52.56,74.92,13,yes
+Sample Zen OfloOZ 24,Ofloxacin + Ornidazole,200 mg + 500 mg,Tablet,Strip of 6 tablets,Sample Pharma G,184.00,164.00,129.59,169.98,49,yes
+Sample Folic Max 74,Folic Acid,5 mg,Capsule,Strip of 10 capsules,Sample Pharma F,18.00,16.00,12.05,16.60,23,no
+Sample Aspi Max 54,Aspirin,150 mg,Capsule,Strip of 15 capsules,Sample Pharma D,13.00,12.00,8.46,11.41,111,yes
+Sample Neev SilvS 21,Silver Sulfadiazine,1%,Ointment,10 g tube,Sample Pharma D,129.00,0,82.46,119.25,106,no
+Sample Cetz Plus 13,Cetirizine,10 mg,Capsule,Strip of 15 capsules,Sample Lifesciences,18.00,16.00,11.86,15.56,91,no
+Sample Surya Diclo 58,Diclofenac,50 mg,Tablet,Strip of 15 tablets,Sample Lifesciences,32.00,31.00,21.09,28.99,0,no
+Sample Metro Safe 95,Metronidazole,200 mg,Tablet,Strip of 15 tablets,Sample Meditech,23.00,20.00,15.57,21.17,101,yes
+Sample Alben Care 77,Albendazole,200 mg/5 ml,Tablet,Strip of 15 tablets,Sample Pharma G,32.00,29.00,22.01,27.57,92,yes
+Sample Lactu DS 93,Lactulose,10 g/15 ml,Suspension,60 ml bottle,Sample Pharma G,222.00,197.00,158.45,196.77,22,no
+Sample Arogya ORS 38,Oral rehydration salts,4.2 g,Drops,15 ml bottle,Sample Pharma E,33.00,0,23.22,27.18,127,no
+Sample Well Folic 30,Folic Acid,5 mg,Tablet,Strip of 6 tablets,Sample Pharma D,22.00,19.00,14.80,20.49,0,no
+Sample AcecloP Plus 70,Aceclofenac + Paracetamol,100 mg + 325 mg,Tablet,Strip of 6 tablets,Sample Pharma A,69.00,61.00,49.08,58.15,68,yes
+Sample VitC MD 60,Vitamin C,500 mg,Tablet,Strip of 10 tablets,Sample Meditech,43.00,0,27.30,38.27,102,no
+Sample Cipro Safe 69,Ciprofloxacin,250 mg,Tablet,Strip of 15 tablets,Sample Pharma B,42.00,0,25.65,36.65,60,yes
+Sample Cure Panto 49,Pantoprazole,40 mg,Tablet,Strip of 6 tablets,Sample Care Labs,137.00,125.00,82.89,129.18,73,yes
+Sample Surya Losar 72,Losartan,25 mg,Tablet,Strip of 6 tablets,Sample Pharma C,67.00,59.00,46.12,58.98,87,yes
+Sample Kaveri Ondan 35,Ondansetron,8 mg,Tablet,Strip of 10 tablets,Sample Pharma A,74.00,64.00,52.98,68.75,0,yes
+Sample Cefix Prime 12,Cefixime,50 mg/5 ml,Capsule,Strip of 10 capsules,Sample Pharma F,173.00,155.00,103.69,161.33,132,yes
+Sample Neev Doxy 68,Doxycycline,100 mg,Tablet,Strip of 10 tablets,Sample Pharma B,56.00,51.00,37.71,51.28,49,yes
+Sample Thyro Gold 63,Levothyroxine,50 mcg,Tablet,Strip of 6 tablets,Sample Pharma G,183.00,171.00,117.91,151.03,63,yes
+Sample Beta DS 72,Betamethasone,0.05%,Cream,15 g tube,Sample Pharma C,66.00,57.00,40.57,61.82,132,yes
+Sample Metf MD 89,Metformin,850 mg,Tablet,Strip of 10 tablets,Sample Meditech,31.00,0,20.99,27.98,121,yes
+Sample Apex CalD 22,Calcium + Vitamin D3,500 mg + 250 IU,Capsule,Strip of 15 capsules,Sample Care Labs,88.00,83.00,58.92,76.65,52,no
+Sample Neev Ibu 34,Ibuprofen,600 mg,Capsule,Strip of 15 capsules,Sample Lifesciences,23.00,21.00,15.26,19.88,52,no
+Sample Apex Beta 38,Betamethasone,0.1%,Cream,30 g tube,Sample Pharma B,64.00,57.00,42.19,54.01,2,yes
+Sample Neev Keto 76,Ketoconazole,2%,Cream,30 g tube,Sample Pharma A,153.00,0,106.52,128.01,138,no
+Sample Ceftri Relief 87,Ceftriaxone,500 mg,Injection,Ampoule,Sample Pharma G,118.00,107.00,70.36,101.80,17,yes
+Sample Nova Folic 17,Folic Acid,5 mg,Capsule,Strip of 15 capsules,Sample Meditech,20.00,18.00,12.01,18.59,43,no
+Sample Surya Domp 30,Domperidone,10 mg,Tablet,Strip of 6 tablets,Sample Pharma F,28.00,25.00,19.86,25.31,57,yes
+Sample Jyoti Zinc 93,Zinc Sulphate,50 mg,Tablet,Strip of 15 tablets,Sample Meditech,59.00,53.00,34.85,54.69,61,no
+Sample Jyoti Panto 70,Pantoprazole,40 mg,Capsule,Strip of 10 capsules,Sample Care Labs,134.00,0,92.43,121.21,21,yes
+Sample VitC SR 67,Vitamin C,500 mg,Tablet,Strip of 10 tablets,Sample Pharma C,53.00,48.00,37.13,49.51,43,no
+Sample Alben Gold 84,Albendazole,200 mg/5 ml,Tablet,Strip of 15 tablets,Sample Pharma G,21.00,0,12.21,19.55,137,yes
+Sample Dexa Forte 40,Dexamethasone,4 mg/ml,IV Infusion,100 ml bottle,Sample Care Labs,20.00,0,14.21,18.95,19,yes
+Sample Atorva ER 78,Atorvastatin,20 mg,Tablet,Strip of 10 tablets,Sample Pharma F,156.00,0,101.84,137.34,0,yes
+Sample Terbi Prime 90,Terbinafine,1%,Gel,30 g tube,Sample Meditech,120.00,114.00,72.39,107.80,38,yes
+Sample Life Amlo 56,Amlodipine,5 mg,Tablet,Strip of 15 tablets,Sample Pharma B,45.00,41.00,26.71,37.70,13,yes
+Sample VitC Safe 41,Vitamin C,500 mg,Capsule,Strip of 10 capsules,Sample Pharma D,52.00,49.00,37.05,47.76,36,no
+Sample Life VitC 74,Vitamin C,500 mg,Capsule,Strip of 15 capsules,Sample Pharma D,43.00,38.00,28.65,37.36,12,no
+Sample Med Alben 43,Albendazole,400 mg,Capsule,Strip of 15 capsules,Sample Lifesciences,25.00,22.00,14.59,21.07,95,yes
+Sample Cefix SR 33,Cefixime,50 mg/5 ml,Tablet,Strip of 6 tablets,Sample Pharma A,196.00,0,117.41,164.15,19,yes
+Sample Sample MontLC 33,Montelukast + Levocetirizine,10 mg + 5 mg,Capsule,Strip of 15 capsules,Sample Pharma A,188.00,175.00,111.93,167.03,0,yes
+Sample Arogya AcecloP 22,Aceclofenac + Paracetamol,100 mg + 325 mg,Tablet,Strip of 6 tablets,Sample Lifesciences,87.00,81.00,55.25,71.54,89,yes
+Sample Life Ondan 65,Ondansetron,4 mg,Tablet,Strip of 15 tablets,Sample Meditech,55.00,51.00,36.92,45.18,0,yes
+Sample Cetz Relief 47,Cetirizine,10 mg,Capsule,Strip of 10 capsules,Sample Pharma E,20.00,19.00,13.10,16.92,7,no
+Sample Sample Telmi 53,Telmisartan,40 mg,Capsule,Strip of 15 capsules,Sample Meditech,96.00,85.00,63.25,88.00,78,yes
+Sample Atorva Safe 77,Atorvastatin,10 mg,Tablet,Strip of 15 tablets,Sample Pharma B,166.00,156.00,99.99,154.44,58,yes
+Sample Zen Sucra 92,Sucralfate,1 g/5 ml,Syrup,170 ml bottle,Sample Pharma B,131.00,116.00,86.87,111.43,0,yes
+Sample Amlo SR 77,Amlodipine,10 mg,Capsule,Strip of 10 capsules,Sample Pharma A,63.00,56.00,44.19,58.11,0,yes
+Sample Bude Max 97,Budesonide,0.5 mg/2 ml,Drops,10 ml bottle,Sample Meditech,302.00,0,184.17,284.59,2,yes
+Sample Doxy Plus 66,Doxycycline,100 mg,Tablet,Strip of 6 tablets,Sample Pharma E,86.00,82.00,51.84,78.08,0,yes
+Sample AcecloP Plus 12,Aceclofenac + Paracetamol,100 mg + 325 mg,Tablet,Strip of 10 tablets,Sample Care Labs,78.00,68.00,50.69,69.46,105,yes
+Sample Apex Metf 37,Metformin,500 mg,Tablet,Strip of 15 tablets,Sample Pharma B,27.00,25.00,18.65,22.29,61,yes
+Sample Thyro Gold 34,Levothyroxine,50 mcg,Capsule,Strip of 15 capsules,Sample Pharma F,129.00,115.00,78.69,112.77,26,yes
+Sample Zen Metf 72,Metformin,850 mg,Tablet,Strip of 15 tablets,Sample Pharma C,38.00,36.00,26.87,36.07,8,yes
+Sample Metf MD 40,Metformin,1000 mg,Tablet,Strip of 15 tablets,Sample Pharma C,39.00,34.00,26.05,35.75,6,yes
+Sample Levocet Plus 72,Levocetirizine,10 mg,Capsule,Strip of 15 capsules,Sample Pharma A,34.00,32.00,20.10,31.36,46,yes
+Sample Tru Cefix 46,Cefixime,100 mg,Tablet,Strip of 6 tablets,Sample Care Labs,118.00,106.00,81.89,98.22,120,yes
+Sample Apex Salbu 11,Salbutamol,100 mcg,Sachet,21 g sachet,Sample Pharma G,194.00,0,125.78,176.75,36,yes
+Sample Kaveri Cetz 27,Cetirizine,5 mg,Tablet,Strip of 15 tablets,Sample Pharma A,39.00,0,27.75,36.40,0,no
+Sample Heal Lactu 85,Lactulose,10 g/15 ml,Syrup,100 ml bottle,Sample Pharma B,218.00,207.00,128.44,178.86,95,no
+Sample RL MD 18,Ringer Lactate,500 ml,Injection,Ampoule,Sample Lifesciences,54.00,50.00,32.26,48.55,6,yes
+Sample Folic Fast 38,Folic Acid,5 mg,Capsule,Strip of 15 capsules,Sample Pharma F,14.00,13.00,8.82,11.97,2,no
+Sample Surya Mero 12,Meropenem,500 mg,Injection,Vial,Sample Pharma B,447.00,427.00,284.26,372.87,131,yes
+Sample Para Gold 44,Paracetamol,325 mg,Tablet,Strip of 6 tablets,Sample Pharma B,16.00,15.00,10.73,14.82,2,no
+Sample Neev Mero 60,Meropenem,1 g,Injection,Pre-filled syringe,Sample Pharma F,763.00,693.00,543.65,662.52,0,yes
+Sample Levocet Pro 49,Levocetirizine,5 mg,Tablet,Strip of 6 tablets,Sample Pharma F,53.00,50.00,33.02,46.89,0,yes
+Sample Ibu Fast 13,Ibuprofen,400 mg,Tablet,Strip of 6 tablets,Sample Pharma F,38.00,33.00,22.21,31.23,3,no
+Sample MontLC Care 47,Montelukast + Levocetirizine,10 mg + 5 mg,Tablet,Strip of 10 tablets,Sample Pharma G,199.00,178.00,118.60,181.66,119,yes
+Sample Med Levocet 79,Levocetirizine,5 mg,Tablet,Strip of 6 tablets,Sample Pharma B,64.00,60.00,45.08,58.96,110,yes
+Sample Furo Prime 71,Furosemide,40 mg,Tablet,Strip of 6 tablets,Sample Pharma F,22.00,21.00,14.90,19.25,107,yes
+Sample Tru Rabe 20,Rabeprazole,20 mg,Tablet,Strip of 15 tablets,Sample Pharma C,104.00,100.00,64.45,97.24,89,yes
+Sample Nova SilvS 67,Silver Sulfadiazine,1%,Cream,30 g tube,Sample Lifesciences,111.00,0,73.12,99.28,96,no
+Sample Med Domp 11,Domperidone,10 mg,Capsule,Strip of 10 capsules,Sample Pharma D,39.00,0,26.56,32.62,0,yes
+Sample Furo Care 32,Furosemide,40 mg,Capsule,Strip of 10 capsules,Sample Pharma B,23.00,21.00,15.27,20.93,60,yes
+Sample Kaveri Cipro 95,Ciprofloxacin,500 mg,Tablet,Strip of 10 tablets,Sample Lifesciences,82.00,0,56.60,74.23,0,yes
+Sample Med Furo 60,Furosemide,40 mg,Tablet,Strip of 15 tablets,Sample Pharma E,27.00,24.00,16.31,23.30,73,yes
+Sample Cefix Pro 75,Cefixime,200 mg,Tablet,Strip of 15 tablets,Sample Pharma E,195.00,0,114.77,178.78,92,yes
+Sample Furo Pro 43,Furosemide,40 mg,Tablet,Strip of 15 tablets,Sample Pharma E,16.00,14.00,9.86,14.67,118,yes
+Sample Sample Glime 13,Glimepiride,4 mg,Capsule,Strip of 15 capsules,Sample Lifesciences,59.00,54.00,36.82,53.07,0,yes
+Sample Folic Prime 26,Folic Acid,5 mg,Capsule,Strip of 15 capsules,Sample Lifesciences,19.00,0,12.78,17.51,9,no
+Sample Rosu Gold 74,Rosuvastatin,10 mg,Capsule,Strip of 15 capsules,Sample Pharma A,132.00,0,76.73,125.00,56,yes
+Sample Zinc Safe 21,Zinc Sulphate,20 mg,Tablet,Strip of 10 tablets,Sample Care Labs,35.00,0,24.21,29.99,118,no
+Sample MoxiEye SR 97,Moxifloxacin Eye Drops,0.5%,Inhaler,200 MD inhaler,Sample Pharma G,156.00,0,97.01,138.11,34,yes
+Sample Neev AmbroG 32,Ambroxol + Guaifenesin,30 mg/5 ml,Suspension,100 ml bottle,Sample Pharma F,122.00,113.00,78.82,107.09,64,no
+Sample Nova Amlo 57,Amlodipine,10 mg,Capsule,Strip of 15 capsules,Sample Pharma G,34.00,29.00,20.58,29.95,90,yes
+Sample ORS Fast 26,Oral rehydration salts,21 g,Inhaler,200 MD inhaler,Sample Pharma C,30.00,26.00,19.23,25.21,84,no
+Sample MontLC Relief 25,Montelukast + Levocetirizine,10 mg + 5 mg,Tablet,Strip of 15 tablets,Sample Pharma A,162.00,153.00,101.84,150.81,45,yes
+Sample Metro MD 72,Metronidazole,400 mg,Tablet,Strip of 15 tablets,Sample Pharma D,21.00,0,14.27,18.24,84,yes
+Sample Cure Azi 53,Azithromycin,500 mg,Capsule,Strip of 15 capsules,Sample Pharma F,110.00,96.00,69.55,97.25,24,yes
+Sample Well Rabe 26,Rabeprazole,20 mg,Tablet,Strip of 6 tablets,Sample Pharma G,66.00,61.00,39.15,57.14,28,yes
+Sample Cetz Safe 25,Cetirizine,10 mg,Tablet,Strip of 15 tablets,Sample Lifesciences,30.00,0,18.02,25.81,0,no
+Sample Arogya Thyro 83,Levothyroxine,50 mcg,Tablet,Strip of 6 tablets,Sample Meditech,136.00,0,97.69,122.87,88,yes
+Sample Rosu Care 78,Rosuvastatin,10 mg,Tablet,Strip of 15 tablets,Sample Meditech,220.00,200.00,154.12,191.74,135,yes
+Sample Amlo Care 43,Amlodipine,5 mg,Capsule,Strip of 15 capsules,Sample Pharma F,30.00,27.00,20.94,26.85,101,yes
+Sample Zen Domp 94,Domperidone,10 mg,Capsule,Strip of 10 capsules,Sample Pharma B,42.00,0,29.28,34.91,34,yes
+Sample Folic ER 14,Folic Acid,5 mg,Capsule,Strip of 15 capsules,Sample Pharma E,14.00,12.00,9.87,12.96,133,no
+Sample Apex Keto 64,Ketoconazole,2%,Cream,30 g tube,Sample Pharma C,77.00,73.00,47.39,72.88,37,no
+Sample Tru Azi 27,Azithromycin,250 mg,Tablet,Strip of 10 tablets,Sample Pharma A,88.00,82.00,52.89,80.59,107,yes
+Sample Alben Pro 79,Albendazole,400 mg,Capsule,Strip of 10 capsules,Sample Meditech,41.00,37.00,28.82,33.89,45,yes
+Sample RL Forte 54,Ringer Lactate,500 ml,IV Infusion,100 ml bottle,Sample Lifesciences,50.00,43.00,34.22,43.90,69,yes
+Sample Salbu ER 63,Salbutamol,2.5 mg/2.5 ml,Drops,10 ml bottle,Sample Pharma C,177.00,163.00,121.04,157.51,137,yes
+Sample Neev ORS 27,Oral rehydration salts,4.2 g,Inhaler,200 MD inhaler,Sample Care Labs,20.00,0,12.41,16.79,113,no
+Sample Arogya Povi 76,Povidone Iodine,10%,Gel,20 g tube,Sample Pharma G,61.00,53.00,37.84,56.18,30,no
+Sample SilvS DS 69,Silver Sulfadiazine,1%,Cream,30 g tube,Sample Pharma C,93.00,86.00,54.35,76.40,81,no
+Sample Neev Amlo 64,Amlodipine,5 mg,Tablet,Strip of 10 tablets,Sample Pharma F,45.00,42.00,28.57,37.02,0,yes
+Sample Neev Rabe 60,Rabeprazole,20 mg,Capsule,Strip of 10 capsules,Sample Pharma A,72.00,0,48.01,61.58,0,yes
+Sample Heal Beta 12,Betamethasone,0.1%,Ointment,20 g tube,Sample Pharma B,53.00,50.00,32.95,47.19,102,yes
+Sample Surya NS 42,Normal Saline 0.9%,500 ml,IV Infusion,100 ml bottle,Sample Pharma G,52.00,47.00,33.58,47.46,105,yes
+Sample Omez Safe 20,Omeprazole,40 mg,Capsule,Strip of 15 capsules,Sample Pharma D,70.00,61.00,45.91,62.13,71,yes
+Sample Kaveri Glime 47,Glimepiride,1 mg,Tablet,Strip of 15 tablets,Sample Pharma D,94.00,85.00,58.97,88.40,32,yes
+Sample Azi Relief 46,Azithromycin,500 mg,Tablet,Strip of 6 tablets,Sample Pharma A,107.00,97.00,74.64,98.53,110,yes
+Sample Life IronA 87,Ferrous Ascorbate,100 mg,Capsule,Strip of 10 capsules,Sample Pharma A,86.00,75.00,59.40,72.36,80,no
+Sample Surya SilvS 92,Silver Sulfadiazine,1%,Gel,30 g tube,Sample Pharma E,85.00,74.00,54.09,79.99,94,no
+Sample VitB DS 64,Vitamin B Complex,Standard,Capsule,Strip of 10 capsules,Sample Pharma C,65.00,57.00,45.76,56.05,99,no
+Sample Cure Folic 91,Folic Acid,5 mg,Capsule,Strip of 15 capsules,Sample Pharma B,22.00,21.00,13.16,19.97,71,no
+Sample Azi Care 77,Azithromycin,500 mg,Capsule,Strip of 10 capsules,Sample Pharma F,107.00,0,75.50,90.47,0,yes
+Sample Heal Zinc 52,Zinc Sulphate,20 mg,Capsule,Strip of 15 capsules,Sample Pharma G,35.00,31.00,24.34,31.69,0,no
+Sample Surya Mero 80,Meropenem,500 mg,Injection,Pre-filled syringe,Sample Pharma E,665.00,595.00,441.24,563.31,80,yes
+Sample Thyro Plus 67,Levothyroxine,100 mcg,Capsule,Strip of 10 capsules,Sample Meditech,94.00,0,63.64,83.23,50,yes
+Sample CMC Pro 55,Carboxymethylcellulose Drops,0.5%,Sachet,1 g sachet,Sample Pharma D,127.00,0,87.36,118.06,58,no
+Sample Atorva Max 47,Atorvastatin,40 mg,Capsule,Strip of 10 capsules,Sample Pharma F,151.00,145.00,88.14,139.26,120,yes
+Sample Ondan SR 75,Ondansetron,8 mg,Capsule,Strip of 15 capsules,Sample Pharma A,77.00,70.00,47.66,63.79,6,yes
+Sample Clopi Pro 41,Clopidogrel,75 mg,Capsule,Strip of 10 capsules,Sample Pharma E,141.00,133.00,86.54,129.04,79,yes
+Sample Bude Plus 79,Budesonide,200 mcg,Drops,15 ml bottle,Sample Pharma D,326.00,0,208.78,304.02,27,yes
+Sample Metf Max 97,Metformin,850 mg,Tablet,Strip of 15 tablets,Sample Meditech,32.00,29.00,20.24,27.81,20,yes
+Sample MontLC Forte 42,Montelukast + Levocetirizine,10 mg + 5 mg,Capsule,Strip of 15 capsules,Sample Care Labs,205.00,177.00,128.66,193.18,33,yes
+Sample Zen Salbu 18,Salbutamol,2.5 mg/2.5 ml,Inhaler,200 MD inhaler,Sample Pharma F,202.00,189.00,132.32,187.77,1,yes
+Sample Cefix MD 26,Cefixime,200 mg,Capsule,Strip of 10 capsules,Sample Pharma B,104.00,97.00,67.84,87.69,9,yes
+Sample Zinc Pro 72,Zinc Sulphate,50 mg,Tablet,Strip of 10 tablets,Sample Care Labs,30.00,27.00,18.08,26.23,0,no
+Sample Zen AmbroG 63,Ambroxol + Guaifenesin,30 mg/5 ml,Suspension,100 ml bottle,Sample Pharma B,96.00,88.00,62.13,83.09,127,no
+Sample Cure CMC 23,Carboxymethylcellulose Drops,0.5%,Drops,10 ml bottle,Sample Pharma A,146.00,129.00,86.95,131.01,27,no
+Sample Zen Alben 70,Albendazole,200 mg/5 ml,Tablet,Strip of 6 tablets,Sample Care Labs,34.00,0,21.61,31.10,123,yes
+Sample ORS MD 57,Oral rehydration salts,4.2 g,Drops,15 ml bottle,Sample Pharma F,17.00,16.00,10.63,16.02,78,no
+Sample Surya AmbroG 54,Ambroxol + Guaifenesin,30 mg/5 ml,Suspension,60 ml bottle,Sample Meditech,77.00,66.00,53.51,65.02,0,no
+Sample Surya Lactu 82,Lactulose,10 g/15 ml,Syrup,170 ml bottle,Sample Meditech,105.00,95.00,74.93,98.18,22,no
+Sample Cefix Relief 41,Cefixime,200 mg,Capsule,Strip of 10 capsules,Sample Pharma A,134.00,122.00,85.61,118.11,7,yes
+Sample Arogya VitC 59,Vitamin C,500 mg,Tablet,Strip of 6 tablets,Sample Pharma F,27.00,24.00,17.80,22.37,0,no
+Sample Doxy Fast 94,Doxycycline,100 mg,Tablet,Strip of 10 tablets,Sample Pharma F,81.00,71.00,53.25,75.98,10,yes
+Sample Cure VitC 31,Vitamin C,500 mg,Tablet,Strip of 10 tablets,Sample Pharma D,32.00,0,19.18,29.30,55,no
+Sample CalD Max 48,Calcium + Vitamin D3,500 mg + 250 IU,Tablet,Strip of 10 tablets,Sample Lifesciences,115.00,103.00,75.50,99.76,78,no
+Sample Metf Relief 82,Metformin,500 mg,Capsule,Strip of 15 capsules,Sample Pharma D,56.00,49.00,39.23,46.68,31,yes
+Sample Zen Cetz 44,Cetirizine,10 mg,Capsule,Strip of 15 capsules,Sample Lifesciences,36.00,34.00,20.94,33.89,81,no
+Sample Para Forte 13,Paracetamol,250 mg/5 ml,Capsule,Strip of 10 capsules,Sample Pharma F,30.00,26.00,17.41,27.23,0,no
+Sample Cure Mero 17,Meropenem,500 mg,IV Infusion,100 ml bottle,Sample Pharma B,485.00,444.00,310.18,413.54,119,yes
+Sample NS Plus 84,Normal Saline 0.9%,500 ml,Injection,Vial,Sample Pharma E,38.00,34.00,25.24,33.06,3,yes
+Sample MontLC Gold 48,Montelukast + Levocetirizine,10 mg + 5 mg,Tablet,Strip of 10 tablets,Sample Pharma G,198.00,175.00,138.05,175.47,119,yes
+Sample Surya VitB 59,Vitamin B Complex,Standard,Capsule,Strip of 10 capsules,Sample Pharma E,56.00,51.00,33.41,46.96,113,no
+Sample CalD Forte 70,Calcium + Vitamin D3,500 mg + 250 IU,Tablet,Strip of 10 tablets,Sample Meditech,112.00,105.00,76.16,103.13,124,no
+Sample Sucra Gold 55,Sucralfate,1 g/5 ml,Syrup,170 ml bottle,Sample Pharma A,146.00,131.00,103.47,130.65,0,yes
+Sample Med Thyro 34,Levothyroxine,25 mcg,Tablet,Strip of 6 tablets,Sample Lifesciences,174.00,167.00,117.57,165.16,110,yes
+Sample Zinc MD 82,Zinc Sulphate,20 mg,Capsule,Strip of 10 capsules,Sample Care Labs,40.00,35.00,23.25,36.08,118,no
+Sample MontLC Safe 60,Montelukast + Levocetirizine,10 mg + 5 mg,Tablet,Strip of 6 tablets,Sample Care Labs,164.00,151.00,107.80,138.44,49,yes
+Sample Jyoti Cetz 99,Cetirizine,10 mg,Tablet,Strip of 6 tablets,Sample Meditech,39.00,36.00,26.37,34.30,35,no
+Sample Tru IronA 22,Ferrous Ascorbate,100 mg,Tablet,Strip of 6 tablets,Sample Pharma F,159.00,148.00,114.37,135.63,56,no
+Sample Sample OfloOZ 50,Ofloxacin + Ornidazole,200 mg + 500 mg,Capsule,Strip of 10 capsules,Sample Pharma A,103.00,98.00,60.71,92.10,72,yes
+Sample Telmi Plus 89,Telmisartan,20 mg,Capsule,Strip of 10 capsules,Sample Pharma B,109.00,104.00,67.20,102.29,23,yes
+Sample Neev Mero 19,Meropenem,1 g,IV Infusion,500 ml bottle,Sample Meditech,655.00,604.00,438.05,540.63,0,yes
+Sample Cure Cetz 14,Cetirizine,5 mg,Capsule,Strip of 10 capsules,Sample Pharma F,18.00,17.00,11.17,15.59,0,no
+Sample Para Fast 88,Paracetamol,325 mg,Capsule,Strip of 15 capsules,Sample Pharma F,25.00,0,16.99,22.05,41,no
+Sample Med Diclo 40,Diclofenac,1%,Tablet,Strip of 6 tablets,Sample Care Labs,65.00,61.00,43.10,58.31,33,no
+Sample PipTazo SR 66,Piperacillin + Tazobactam,4.5 g,Injection,Pre-filled syringe,Sample Pharma G,235.00,207.00,167.30,212.12,0,yes
+Sample Arogya Dexa 20,Dexamethasone,4 mg/ml,IV Infusion,500 ml bottle,Sample Pharma C,26.00,23.00,18.23,21.61,130,yes
+Sample Arogya OfloOZ 12,Ofloxacin + Ornidazole,200 mg + 500 mg,Tablet,Strip of 6 tablets,Sample Lifesciences,164.00,149.00,104.57,149.24,0,yes
+Sample Med VitB 22,Vitamin B Complex,Standard,Capsule,Strip of 10 capsules,Sample Lifesciences,56.00,0,33.81,46.79,37,no
+Sample Med NS 57,Normal Saline 0.9%,500 ml,Injection,Ampoule,Sample Meditech,58.00,50.00,41.43,49.07,94,yes
+Sample IronA Fast 38,Ferrous Ascorbate,100 mg,Capsule,Strip of 15 capsules,Sample Pharma C,158.00,146.00,92.02,141.24,111,no
+Sample Kaveri Rabe 97,Rabeprazole,20 mg,Tablet,Strip of 15 tablets,Sample Pharma F,95.00,82.00,56.33,81.84,123,yes
+Sample Sample Zinc 87,Zinc Sulphate,20 mg,Capsule,Strip of 10 capsules,Sample Pharma E,31.00,28.00,21.54,27.60,34,no
+Sample Sample Diclo 30,Diclofenac,50 mg,Tablet,Strip of 6 tablets,Sample Pharma A,52.00,0,34.24,46.31,99,no
+Sample Med Cetz 19,Cetirizine,10 mg,Capsule,Strip of 10 capsules,Sample Pharma B,35.00,31.00,20.42,32.64,0,no
+Sample SilvS Forte 73,Silver Sulfadiazine,1%,Cream,30 g tube,Sample Pharma B,108.00,100.00,74.79,96.91,44,no
+Sample AcecloP Pro 24,Aceclofenac + Paracetamol,100 mg + 325 mg,Capsule,Strip of 10 capsules,Sample Pharma D,90.00,86.00,54.73,85.28,0,yes
+Sample MoxiEye Max 91,Moxifloxacin Eye Drops,0.5%,Drops,10 ml bottle,Sample Lifesciences,174.00,160.00,113.42,160.23,0,yes
+Sample Med Zinc 28,Zinc Sulphate,20 mg,Capsule,Strip of 15 capsules,Sample Pharma F,58.00,0,41.38,49.40,0,no
+Sample Omez Prime 68,Omeprazole,20 mg,Tablet,Strip of 10 tablets,Sample Lifesciences,49.00,0,34.06,44.12,0,yes
+Sample Jyoti Sucra 94,Sucralfate,1 g/5 ml,Syrup,100 ml bottle,Sample Care Labs,165.00,156.00,110.52,154.05,17,yes
+Sample Med MontLC 82,Montelukast + Levocetirizine,10 mg + 5 mg,Tablet,Strip of 15 tablets,Sample Pharma F,214.00,0,135.65,189.43,91,yes
+Sample Metf DS 77,Metformin,850 mg,Tablet,Strip of 10 tablets,Sample Pharma G,39.00,35.00,24.55,35.52,55,yes
+Sample Furo Relief 96,Furosemide,40 mg,Tablet,Strip of 6 tablets,Sample Lifesciences,25.00,24.00,15.49,21.49,0,yes
+Sample Metf Relief 36,Metformin,1000 mg,Capsule,Strip of 10 capsules,Sample Pharma B,43.00,40.00,26.16,39.27,30,yes
+Sample Cetz Safe 84,Cetirizine,5 mg,Capsule,Strip of 15 capsules,Sample Pharma C,26.00,24.00,16.18,23.49,22,no
+Sample AmbroG Max 26,Ambroxol + Guaifenesin,30 mg/5 ml,Syrup,100 ml bottle,Sample Pharma B,122.00,0,82.02,114.91,0,no
+Sample Amlo ER 50,Amlodipine,10 mg,Capsule,Strip of 15 capsules,Sample Pharma F,49.00,45.00,35.04,43.04,16,yes
+Sample MontLC Max 86,Montelukast + Levocetirizine,10 mg + 5 mg,Tablet,Strip of 10 tablets,Sample Pharma F,152.00,134.00,93.13,126.62,0,yes
+Sample PipTazo ER 46,Piperacillin + Tazobactam,4.5 g,IV Infusion,500 ml bottle,Sample Lifesciences,331.00,0,236.02,284.16,66,yes
+Sample RL Prime 41,Ringer Lactate,500 ml,IV Infusion,500 ml bottle,Sample Pharma A,54.00,48.00,35.25,48.26,114,yes
+Sample Azi Relief 89,Azithromycin,100 mg/5 ml,Tablet,Strip of 10 tablets,Sample Pharma A,183.00,174.00,107.16,173.40,139,yes
+Sample Amlo DS 22,Amlodipine,5 mg,Capsule,Strip of 15 capsules,Sample Pharma A,58.00,0,36.08,50.75,59,yes
+Sample Furo Gold 37,Furosemide,40 mg,Tablet,Strip of 10 tablets,Sample Pharma G,26.00,0,18.31,22.50,56,yes
+Sample Kaveri Mero 72,Meropenem,500 mg,Injection,Pre-filled syringe,Sample Pharma G,443.00,390.00,308.96,384.41,134,yes
+Sample ORS Max 11,Oral rehydration salts,4.2 g,Sachet,21 g sachet,Sample Pharma A,28.00,26.00,19.06,24.87,71,no
+Sample Neev Aspi 96,Aspirin,75 mg,Tablet,Strip of 6 tablets,Sample Meditech,19.00,17.00,13.46,15.76,130,yes
+Sample Dexa DS 25,Dexamethasone,4 mg/ml,Injection,Vial,Sample Meditech,24.00,21.00,15.08,19.72,113,yes
+Sample Jyoti Folic 35,Folic Acid,5 mg,Capsule,Strip of 15 capsules,Sample Pharma E,19.00,17.00,12.31,15.76,73,no
+Sample Ondan DS 62,Ondansetron,8 mg,Capsule,Strip of 15 capsules,Sample Care Labs,86.00,77.00,59.35,79.05,21,yes
+Sample AmbroG SR 64,Ambroxol + Guaifenesin,30 mg/5 ml,Syrup,100 ml bottle,Sample Pharma E,75.00,0,51.74,70.68,107,no
+Sample AmbroG Kid 38,Ambroxol + Guaifenesin,30 mg/5 ml,Suspension,60 ml bottle,Sample Pharma G,72.00,68.00,43.98,62.17,57,no
+Sample NS ER 42,Normal Saline 0.9%,100 ml,IV Infusion,100 ml bottle,Sample Pharma F,46.00,43.00,29.10,37.88,118,yes
+Sample Sample MontLC 43,Montelukast + Levocetirizine,10 mg + 5 mg,Tablet,Strip of 15 tablets,Sample Pharma E,173.00,0,118.10,144.20,20,yes
+Sample Surya Zinc 46,Zinc Sulphate,20 mg,Tablet,Strip of 6 tablets,Sample Pharma E,29.00,26.00,17.75,26.38,12,no
+Sample Well Cipro 55,Ciprofloxacin,250 mg,Capsule,Strip of 10 capsules,Sample Meditech,86.00,0,58.34,77.24,0,yes
+Sample ORS Kid 92,Oral rehydration salts,21 g,Inhaler,200 MD inhaler,Sample Pharma D,30.00,29.00,18.67,27.20,127,no
+Sample Atorva Max 89,Atorvastatin,20 mg,Tablet,Strip of 10 tablets,Sample Lifesciences,126.00,118.00,85.73,111.39,33,yes
+Sample Neev Dexa 56,Dexamethasone,4 mg/ml,IV Infusion,500 ml bottle,Sample Pharma E,16.00,15.00,10.56,14.07,116,yes
+Sample Well AmbroG 17,Ambroxol + Guaifenesin,30 mg/5 ml,Syrup,100 ml bottle,Sample Lifesciences,144.00,137.00,90.10,126.59,55,no
+Sample Ceftri Gold 65,Ceftriaxone,500 mg,IV Infusion,100 ml bottle,Sample Lifesciences,57.00,51.00,37.85,53.19,56,yes
+Sample Thyro Kid 63,Levothyroxine,50 mcg,Tablet,Strip of 6 tablets,Sample Lifesciences,150.00,0,90.42,126.43,90,yes
+Sample Terbi MD 46,Terbinafine,1%,Gel,20 g tube,Sample Pharma B,137.00,121.00,80.50,114.27,0,yes
+Sample Arogya Beta 93,Betamethasone,0.05%,Cream,30 g tube,Sample Pharma C,56.00,0,37.88,50.52,134,yes
+Sample Rosu Fast 83,Rosuvastatin,20 mg,Capsule,Strip of 15 capsules,Sample Pharma D,155.00,148.00,95.24,128.04,0,yes
+Sample Rabe Forte 75,Rabeprazole,20 mg,Capsule,Strip of 10 capsules,Sample Pharma B,67.00,0,42.55,59.32,100,yes
+Sample Arogya Para 78,Paracetamol,325 mg,Tablet,Strip of 6 tablets,Sample Pharma A,21.00,19.00,14.35,18.76,0,no
+Sample Well OfloOZ 37,Ofloxacin + Ornidazole,200 mg + 500 mg,Capsule,Strip of 10 capsules,Sample Pharma D,126.00,121.00,81.23,110.83,17,yes
+Sample Thyro Prime 22,Levothyroxine,25 mcg,Tablet,Strip of 10 tablets,Sample Pharma C,191.00,167.00,134.22,175.49,55,yes
+Sample Metro Safe 71,Metronidazole,200 mg,Capsule,Strip of 15 capsules,Sample Pharma A,23.00,0,15.67,20.76,37,yes
+Sample Tru Lactu 15,Lactulose,10 g/15 ml,Syrup,170 ml bottle,Sample Pharma C,147.00,133.00,85.99,139.42,0,no
+Sample AmoxClav Pro 97,Amoxicillin + Clavulanic Acid,375 mg,Capsule,Strip of 15 capsules,Sample Pharma E,254.00,0,155.60,226.95,0,yes
+Sample Life Diclo 93,Diclofenac,75 mg,Capsule,Strip of 15 capsules,Sample Lifesciences,32.00,0,18.77,26.81,38,no
+Sample Cipro Plus 72,Ciprofloxacin,500 mg,Tablet,Strip of 15 tablets,Sample Pharma G,60.00,0,41.09,51.70,0,yes
+Sample Zen Mero 13,Meropenem,1 g,Injection,Ampoule,Sample Pharma C,534.00,0,343.60,439.54,126,yes
+Sample Furo Max 78,Furosemide,40 mg,Capsule,Strip of 10 capsules,Sample Pharma E,21.00,20.00,13.41,19.25,17,yes
+Sample Tru Ibu 94,Ibuprofen,600 mg,Tablet,Strip of 15 tablets,Sample Pharma A,35.00,31.00,20.55,30.57,35,no
+Sample Para Pro 26,Paracetamol,125 mg/5 ml,Tablet,Strip of 6 tablets,Sample Meditech,28.00,27.00,19.71,24.62,135,no
+Sample Lactu Relief 44,Lactulose,10 g/15 ml,Suspension,60 ml bottle,Sample Pharma E,177.00,159.00,124.77,149.60,93,no
+Sample Med Mero 44,Meropenem,1 g,Injection,Pre-filled syringe,Sample Pharma D,703.00,624.00,424.29,639.97,116,yes
+Sample Azi Plus 12,Azithromycin,100 mg/5 ml,Capsule,Strip of 10 capsules,Sample Pharma F,181.00,160.00,120.31,154.45,0,yes
+Sample Cure Terbi 20,Terbinafine,250 mg,Ointment,20 g tube,Sample Pharma E,181.00,161.00,113.25,157.54,0,yes
+Sample Nova AcecloP 34,Aceclofenac + Paracetamol,100 mg + 325 mg,Tablet,Strip of 15 tablets,Sample Pharma C,48.00,0,31.90,44.35,0,yes
+Sample Beta Care 66,Betamethasone,0.05%,Ointment,10 g tube,Sample Meditech,45.00,0,29.40,38.87,37,yes
+Sample Folic DS 42,Folic Acid,5 mg,Tablet,Strip of 6 tablets,Sample Pharma B,16.00,0,9.95,14.96,25,no
+Sample Thyro DS 69,Levothyroxine,100 mcg,Capsule,Strip of 10 capsules,Sample Pharma E,196.00,179.00,125.24,168.94,0,yes
+Sample CMC Kid 79,Carboxymethylcellulose Drops,0.5%,Inhaler,200 MD inhaler,Sample Pharma B,121.00,108.00,86.62,114.14,0,no
+Sample Surya OfloOZ 70,Ofloxacin + Ornidazole,200 mg + 500 mg,Capsule,Strip of 10 capsules,Sample Pharma E,156.00,134.00,111.61,137.27,101,yes
+Sample Kaveri Zinc 95,Zinc Sulphate,20 mg,Tablet,Strip of 15 tablets,Sample Pharma F,46.00,42.00,29.27,38.95,0,no
+Sample Ibu Gold 41,Ibuprofen,200 mg,Tablet,Strip of 6 tablets,Sample Pharma A,30.00,28.00,17.82,28.50,139,no
+Sample Med AmbroG 71,Ambroxol + Guaifenesin,30 mg/5 ml,Syrup,170 ml bottle,Sample Pharma F,125.00,0,85.01,118.24,39,no
+Sample Arogya Metf 68,Metformin,500 mg,Capsule,Strip of 10 capsules,Sample Pharma B,54.00,0,31.88,49.05,36,yes
+Sample Life Cipro 67,Ciprofloxacin,500 mg,Capsule,Strip of 15 capsules,Sample Pharma D,72.00,67.00,47.46,66.06,40,yes
+Sample Well NS 67,Normal Saline 0.9%,100 ml,Injection,Pre-filled syringe,Sample Pharma B,46.00,0,31.63,42.92,88,yes
+Sample Neev Omez 42,Omeprazole,20 mg,Capsule,Strip of 15 capsules,Sample Pharma B,38.00,34.00,24.52,31.30,129,yes
+Sample MoxiEye Kid 88,Moxifloxacin Eye Drops,0.5%,Drops,10 ml bottle,Sample Pharma D,124.00,118.00,85.01,109.45,86,yes
+Sample Jyoti Metf 14,Metformin,850 mg,Capsule,Strip of 15 capsules,Sample Pharma C,43.00,0,29.10,39.15,56,yes
+Sample IronA Pro 19,Ferrous Ascorbate,100 mg,Capsule,Strip of 15 capsules,Sample Pharma A,109.00,99.00,68.55,100.46,29,no
+Sample Arogya Amlo 37,Amlodipine,2.5 mg,Capsule,Strip of 10 capsules,Sample Meditech,32.00,29.00,20.92,30.16,96,yes
+Sample RL SR 12,Ringer Lactate,500 ml,IV Infusion,500 ml bottle,Sample Pharma A,69.00,60.00,47.21,60.48,61,yes
+Sample Tru AcecloP 19,Aceclofenac + Paracetamol,100 mg + 325 mg,Capsule,Strip of 10 capsules,Sample Lifesciences,69.00,63.00,47.45,58.00,62,yes
+Sample CMC Kid 73,Carboxymethylcellulose Drops,0.5%,Sachet,21 g sachet,Sample Meditech,179.00,0,127.58,165.63,119,no
+Sample Alben ER 33,Albendazole,400 mg,Capsule,Strip of 10 capsules,Sample Meditech,37.00,33.00,21.85,31.26,107,yes
+Sample Ibu Gold 15,Ibuprofen,600 mg,Tablet,Strip of 15 tablets,Sample Care Labs,24.00,21.00,14.10,21.95,0,no
+Sample OfloOZ Max 60,Ofloxacin + Ornidazole,200 mg + 500 mg,Tablet,Strip of 10 tablets,Sample Pharma C,149.00,135.00,98.36,135.73,1,yes
+Sample Cefix Fast 63,Cefixime,100 mg,Capsule,Strip of 15 capsules,Sample Pharma A,149.00,0,106.26,135.25,0,yes
+Sample Povi Pro 35,Povidone Iodine,10%,Cream,30 g tube,Sample Pharma F,57.00,0,38.99,52.68,125,no
+Sample Doxy Max 86,Doxycycline,100 mg,Tablet,Strip of 10 tablets,Sample Pharma D,67.00,58.00,42.07,61.91,40,yes
+Sample CalD Prime 27,Calcium + Vitamin D3,500 mg + 250 IU,Capsule,Strip of 15 capsules,Sample Pharma E,104.00,91.00,72.75,88.83,0,no
+Sample MoxiEye SR 36,Moxifloxacin Eye Drops,0.5%,Drops,15 ml bottle,Sample Pharma G,237.00,225.00,146.01,195.53,6,yes
+Sample Well Cetz 29,Cetirizine,10 mg,Tablet,Strip of 15 tablets,Sample Care Labs,27.00,0,17.82,25.36,0,no
+Sample ORS Care 28,Oral rehydration salts,21 g,Inhaler,200 MD inhaler,Sample Pharma B,21.00,20.00,14.44,19.46,0,no
+Sample Aspi Safe 40,Aspirin,150 mg,Capsule,Strip of 10 capsules,Sample Meditech,18.00,16.00,12.72,15.36,101,yes
+Sample Cipro Kid 66,Ciprofloxacin,250 mg,Capsule,Strip of 15 capsules,Sample Pharma F,75.00,70.00,47.09,70.33,138,yes
+Sample Life Metro 45,Metronidazole,200 mg,Tablet,Strip of 6 tablets,Sample Pharma D,19.00,17.00,13.32,15.70,103,yes
+Sample Levocet MD 73,Levocetirizine,5 mg,Capsule,Strip of 10 capsules,Sample Pharma E,69.00,0,49.23,63.75,58,yes
+Sample Clopi ER 17,Clopidogrel,75 mg,Tablet,Strip of 10 tablets,Sample Pharma G,119.00,111.00,84.71,99.89,133,yes
+Sample Rabe Kid 59,Rabeprazole,20 mg,Tablet,Strip of 10 tablets,Sample Pharma B,58.00,55.00,39.02,52.57,118,yes
+Sample Surya Diclo 66,Diclofenac,1%,Tablet,Strip of 15 tablets,Sample Pharma C,37.00,35.00,22.80,30.71,0,no
+Sample Neev Omez 58,Omeprazole,40 mg,Tablet,Strip of 10 tablets,Sample Meditech,58.00,51.00,39.24,50.09,12,yes
+Sample Arogya Ibu 36,Ibuprofen,200 mg,Tablet,Strip of 15 tablets,Sample Lifesciences,39.00,36.00,23.48,33.94,26,no
+Sample Nova Bude 15,Budesonide,200 mcg,Inhaler,200 MD inhaler,Sample Lifesciences,322.00,0,189.85,284.84,34,yes
+Sample Sample Ceftri 17,Ceftriaxone,500 mg,IV Infusion,100 ml bottle,Sample Pharma D,102.00,0,70.89,86.97,5,yes
+Sample PipTazo MD 63,Piperacillin + Tazobactam,4.5 g,IV Infusion,100 ml bottle,Sample Pharma A,284.00,271.00,172.82,259.61,92,yes
+Sample PipTazo Gold 65,Piperacillin + Tazobactam,4.5 g,Injection,Vial,Sample Pharma A,196.00,177.00,117.91,180.04,105,yes
+Sample Panto Safe 44,Pantoprazole,40 mg,Tablet,Strip of 6 tablets,Sample Pharma D,94.00,87.00,54.53,81.00,2,yes
+Sample Apex SilvS 13,Silver Sulfadiazine,1%,Gel,30 g tube,Sample Meditech,71.00,65.00,44.60,62.37,39,no
+Sample PipTazo Gold 76,Piperacillin + Tazobactam,4.5 g,IV Infusion,500 ml bottle,Sample Meditech,244.00,0,157.67,207.78,20,yes
+Sample Losar Fast 29,Losartan,50 mg,Capsule,Strip of 15 capsules,Sample Lifesciences,67.00,0,47.30,56.51,14,yes
+Sample Ibu DS 24,Ibuprofen,200 mg,Capsule,Strip of 15 capsules,Sample Care Labs,26.00,23.00,17.20,24.01,62,no
+Sample Cure Levocet 71,Levocetirizine,5 mg,Tablet,Strip of 10 tablets,Sample Pharma C,58.00,51.00,38.05,52.50,78,yes
+Sample Cetz MD 72,Cetirizine,5 mg,Capsule,Strip of 15 capsules,Sample Pharma B,31.00,28.00,20.07,27.25,63,no
+Sample Rosu MD 95,Rosuvastatin,20 mg,Capsule,Strip of 15 capsules,Sample Lifesciences,145.00,139.00,84.47,134.60,105,yes
+Sample Well Domp 26,Domperidone,10 mg,Capsule,Strip of 10 capsules,Sample Lifesciences,25.00,22.00,15.73,20.87,4,yes
+Sample Med Ceftri 22,Ceftriaxone,1 g,IV Infusion,500 ml bottle,Sample Care Labs,64.00,60.00,42.03,55.34,97,yes
+Sample Omez Plus 75,Omeprazole,40 mg,Capsule,Strip of 15 capsules,Sample Care Labs,83.00,79.00,53.93,75.57,119,yes
+Sample Sample CalD 82,Calcium + Vitamin D3,500 mg + 250 IU,Tablet,Strip of 10 tablets,Sample Pharma F,137.00,121.00,79.77,118.56,0,no
+Sample Well Amlo 59,Amlodipine,5 mg,Tablet,Strip of 15 tablets,Sample Pharma B,57.00,54.00,35.73,52.24,21,yes
+Sample Sample Cipro 21,Ciprofloxacin,250 mg,Capsule,Strip of 15 capsules,Sample Pharma G,63.00,0,42.13,54.27,0,yes
+Sample Amlo Kid 32,Amlodipine,2.5 mg,Capsule,Strip of 10 capsules,Sample Pharma A,45.00,41.00,30.06,41.10,0,yes
+Sample Life Atorva 31,Atorvastatin,10 mg,Capsule,Strip of 15 capsules,Sample Pharma B,101.00,95.00,69.10,88.45,127,yes
+Sample Arogya Rosu 87,Rosuvastatin,5 mg,Tablet,Strip of 6 tablets,Sample Meditech,107.00,102.00,64.70,96.20,0,yes
+Sample Ondan Prime 19,Ondansetron,4 mg,Capsule,Strip of 10 capsules,Sample Pharma D,63.00,57.00,43.44,53.40,0,yes
+Sample Zen MoxiEye 60,Moxifloxacin Eye Drops,0.5%,Drops,10 ml bottle,Sample Pharma D,177.00,0,116.52,162.27,113,yes
+Sample Neev Zinc 10,Zinc Sulphate,50 mg,Tablet,Strip of 15 tablets,Sample Lifesciences,52.00,46.00,31.74,46.67,130,no
+Sample Nova CMC 49,Carboxymethylcellulose Drops,0.5%,Inhaler,200 MD inhaler,Sample Meditech,96.00,90.00,65.45,88.28,31,no
+Sample Jyoti Bude 86,Budesonide,0.5 mg/2 ml,Sachet,1 g sachet,Sample Pharma D,157.00,143.00,105.01,145.45,29,yes
+Sample VitC Safe 16,Vitamin C,500 mg,Tablet,Strip of 6 tablets,Sample Care Labs,38.00,0,22.87,35.78,48,no
+Sample AmbroG Plus 45,Ambroxol + Guaifenesin,30 mg/5 ml,Syrup,100 ml bottle,Sample Care Labs,115.00,103.00,80.74,99.03,0,no
+Sample Ceftri Prime 46,Ceftriaxone,1 g,IV Infusion,100 ml bottle,Sample Pharma G,85.00,80.00,56.93,76.03,16,yes
+Sample Sample Cetz 99,Cetirizine,10 mg,Capsule,Strip of 15 capsules,Sample Pharma F,23.00,21.00,15.00,20.26,86,no
+Sample Para Safe 53,Paracetamol,125 mg/5 ml,Tablet,Strip of 6 tablets,Sample Care Labs,22.00,21.00,13.22,18.15,39,no
+Sample Jyoti Sucra 44,Sucralfate,1 g/5 ml,Suspension,100 ml bottle,Sample Care Labs,252.00,230.00,162.52,211.97,0,yes
+Sample Kaveri Atorva 23,Atorvastatin,40 mg,Capsule,Strip of 15 capsules,Sample Care Labs,118.00,103.00,77.44,108.98,99,yes
+Sample Surya MontLC 44,Montelukast + Levocetirizine,10 mg + 5 mg,Tablet,Strip of 15 tablets,Sample Pharma G,147.00,128.00,90.96,130.11,28,yes
+Sample Neev Telmi 42,Telmisartan,80 mg,Capsule,Strip of 10 capsules,Sample Lifesciences,136.00,124.00,81.86,120.92,110,yes
+Sample Losar Max 52,Losartan,25 mg,Tablet,Strip of 10 tablets,Sample Pharma G,77.00,72.00,52.75,66.18,106,yes
+Sample Alben Fast 45,Albendazole,400 mg,Tablet,Strip of 6 tablets,Sample Pharma A,31.00,27.00,18.13,28.80,98,yes
+Sample VitB Fast 79,Vitamin B Complex,Standard,Tablet,Strip of 15 tablets,Sample Pharma A,68.00,63.00,46.30,59.72,21,no
+Sample Zen Rosu 97,Rosuvastatin,20 mg,Capsule,Strip of 15 capsules,Sample Pharma E,125.00,120.00,73.27,115.87,28,yes
+Sample Keto Safe 69,Ketoconazole,2%,Cream,15 g tube,Sample Pharma C,85.00,0,60.82,76.35,55,no
+Sample Nova Furo 25,Furosemide,40 mg,Tablet,Strip of 10 tablets,Sample Meditech,34.00,32.00,22.40,31.71,115,yes
+Sample Amlo Pro 52,Amlodipine,2.5 mg,Capsule,Strip of 10 capsules,Sample Meditech,59.00,51.00,37.25,55.27,82,yes
+Sample Ondan DS 67,Ondansetron,8 mg,Capsule,Strip of 15 capsules,Sample Pharma G,75.00,0,47.27,61.62,0,yes
+Sample Ibu Prime 16,Ibuprofen,400 mg,Capsule,Strip of 10 capsules,Sample Pharma D,28.00,0,17.61,23.56,0,no
+Sample Surya Diclo 30,Diclofenac,1%,Tablet,Strip of 10 tablets,Sample Pharma A,53.00,47.00,35.30,46.09,110,no
+Sample Arogya Ondan 67,Ondansetron,4 mg,Tablet,Strip of 6 tablets,Sample Pharma C,76.00,73.00,51.99,64.21,34,yes
+Sample Jyoti Alben 49,Albendazole,200 mg/5 ml,Capsule,Strip of 15 capsules,Sample Pharma A,26.00,23.00,15.91,22.20,67,yes
+Sample Kaveri Panto 10,Pantoprazole,40 mg,Tablet,Strip of 6 tablets,Sample Pharma A,108.00,98.00,68.12,93.77,3,yes
+Sample Well Rabe 52,Rabeprazole,20 mg,Capsule,Strip of 10 capsules,Sample Pharma G,109.00,99.00,75.10,93.95,0,yes
+Sample Sample Clopi 40,Clopidogrel,75 mg,Capsule,Strip of 15 capsules,Sample Pharma C,122.00,108.00,86.53,106.38,130,yes
+Sample Apex PipTazo 13,Piperacillin + Tazobactam,4.5 g,IV Infusion,100 ml bottle,Sample Pharma D,374.00,345.00,251.82,326.89,106,yes
+Sample Rosu Kid 73,Rosuvastatin,5 mg,Capsule,Strip of 15 capsules,Sample Pharma B,198.00,178.00,126.11,182.95,83,yes
+Sample Salbu Care 99,Salbutamol,100 mcg,Drops,10 ml bottle,Sample Pharma E,116.00,108.00,75.60,96.31,19,yes
+Sample Metf Care 27,Metformin,1000 mg,Capsule,Strip of 10 capsules,Sample Pharma G,55.00,50.00,39.49,51.27,117,yes
+Sample Surya MontLC 31,Montelukast + Levocetirizine,10 mg + 5 mg,Capsule,Strip of 10 capsules,Sample Pharma E,219.00,193.00,140.79,206.88,0,yes
+Sample MontLC Plus 78,Montelukast + Levocetirizine,10 mg + 5 mg,Tablet,Strip of 6 tablets,Sample Pharma C,195.00,0,126.71,170.50,69,yes
+Sample Tru Levocet 99,Levocetirizine,5 mg,Capsule,Strip of 15 capsules,Sample Pharma A,53.00,0,36.27,50.16,73,yes
+Sample Tru Atorva 87,Atorvastatin,40 mg,Tablet,Strip of 6 tablets,Sample Pharma G,138.00,128.00,83.32,122.21,0,yes
+Sample Arogya CalD 97,Calcium + Vitamin D3,500 mg + 250 IU,Capsule,Strip of 15 capsules,Sample Pharma F,70.00,63.00,42.60,60.57,0,no
+Sample Dexa Pro 45,Dexamethasone,4 mg/ml,IV Infusion,500 ml bottle,Sample Pharma E,25.00,22.00,17.82,23.60,0,yes
+Sample Nova Atorva 67,Atorvastatin,40 mg,Tablet,Strip of 10 tablets,Sample Pharma B,136.00,0,81.42,114.87,102,yes
+Sample MontLC Fast 20,Montelukast + Levocetirizine,10 mg + 5 mg,Tablet,Strip of 10 tablets,Sample Lifesciences,102.00,0,72.36,86.04,15,yes
+Sample Cetz Max 78,Cetirizine,5 mg,Tablet,Strip of 6 tablets,Sample Pharma F,37.00,35.00,23.69,34.65,29,no
+Sample Atorva Relief 67,Atorvastatin,40 mg,Capsule,Strip of 15 capsules,Sample Care Labs,81.00,76.00,52.96,67.84,121,yes
+Sample Tru MoxiEye 95,Moxifloxacin Eye Drops,0.5%,Sachet,1 g sachet,Sample Pharma A,146.00,0,97.64,137.15,91,yes
+Sample Domp Kid 67,Domperidone,10 mg,Tablet,Strip of 10 tablets,Sample Pharma C,38.00,36.00,24.84,31.93,117,yes
+Sample Well Cefix 17,Cefixime,50 mg/5 ml,Capsule,Strip of 10 capsules,Sample Pharma F,103.00,89.00,72.39,87.08,98,yes
+Sample Cipro MD 47,Ciprofloxacin,500 mg,Capsule,Strip of 10 capsules,Sample Pharma D,86.00,79.00,53.78,77.93,0,yes
+Sample Doxy SR 33,Doxycycline,100 mg,Capsule,Strip of 15 capsules,Sample Pharma B,72.00,0,43.14,59.08,101,yes
+Sample Life Povi 86,Povidone Iodine,10%,Ointment,20 g tube,Sample Meditech,55.00,49.00,32.20,48.35,49,no
+Sample PipTazo Kid 27,Piperacillin + Tazobactam,4.5 g,IV Infusion,100 ml bottle,Sample Pharma G,312.00,291.00,183.92,263.44,119,yes
+Sample Ibu Plus 62,Ibuprofen,400 mg,Capsule,Strip of 10 capsules,Sample Meditech,41.00,37.00,24.75,37.53,48,no
+Sample Keto MD 60,Ketoconazole,2%,Gel,30 g tube,Sample Care Labs,90.00,80.00,61.82,81.99,94,no
+Sample Neev Amlo 37,Amlodipine,2.5 mg,Tablet,Strip of 15 tablets,Sample Pharma B,49.00,46.00,33.19,44.97,128,yes
+Sample Arogya Keto 59,Ketoconazole,2%,Ointment,10 g tube,Sample Lifesciences,99.00,89.00,64.49,86.54,81,no
+Sample Cure IronA 96,Ferrous Ascorbate,100 mg,Tablet,Strip of 6 tablets,Sample Care Labs,85.00,0,55.24,70.32,46,no
+Sample Rabe Kid 47,Rabeprazole,20 mg,Tablet,Strip of 10 tablets,Sample Meditech,79.00,69.00,49.44,72.28,38,yes
+Sample Kaveri Rosu 73,Rosuvastatin,5 mg,Capsule,Strip of 10 capsules,Sample Pharma G,187.00,168.00,120.44,159.19,10,yes
+Sample Furo SR 25,Furosemide,40 mg,Tablet,Strip of 15 tablets,Sample Pharma A,27.00,24.00,18.25,23.68,37,yes
+Sample Tru VitC 60,Vitamin C,500 mg,Tablet,Strip of 15 tablets,Sample Pharma C,48.00,41.00,29.08,41.32,5,no
+Sample Surya Telmi 25,Telmisartan,40 mg,Capsule,Strip of 15 capsules,Sample Pharma F,114.00,99.00,77.98,104.97,50,yes
+Sample Zinc ER 75,Zinc Sulphate,20 mg,Tablet,Strip of 10 tablets,Sample Pharma D,55.00,51.00,32.06,48.78,117,no
+Sample Mero Gold 15,Meropenem,500 mg,IV Infusion,100 ml bottle,Sample Pharma G,687.00,652.00,468.22,607.70,0,yes
+Sample Panto Pro 79,Pantoprazole,20 mg,Tablet,Strip of 15 tablets,Sample Pharma B,122.00,114.00,80.32,103.43,84,yes
+Sample Tru Cipro 39,Ciprofloxacin,250 mg,Capsule,Strip of 10 capsules,Sample Pharma D,72.00,0,42.41,67.28,0,yes
+Sample Doxy Pro 12,Doxycycline,100 mg,Tablet,Strip of 10 tablets,Sample Meditech,48.00,44.00,33.65,40.82,0,yes
+Sample Cure Povi 98,Povidone Iodine,10%,Ointment,20 g tube,Sample Pharma E,113.00,101.00,74.57,97.23,0,no
+Sample IronA Relief 19,Ferrous Ascorbate,100 mg,Capsule,Strip of 15 capsules,Sample Pharma C,155.00,137.00,94.42,131.92,71,no
+Sample Heal Terbi 20,Terbinafine,1%,Ointment,20 g tube,Sample Pharma B,84.00,0,54.33,75.81,65,yes
+Sample Thyro SR 57,Levothyroxine,50 mcg,Capsule,Strip of 15 capsules,Sample Care Labs,178.00,0,120.59,160.40,20,yes
+Sample Cure Domp 86,Domperidone,10 mg,Capsule,Strip of 10 capsules,Sample Lifesciences,31.00,27.00,19.93,27.00,23,yes
+Sample NS Plus 13,Normal Saline 0.9%,100 ml,Injection,Ampoule,Sample Pharma C,27.00,24.00,16.20,25.20,90,yes
+Sample Furo SR 46,Furosemide,40 mg,Capsule,Strip of 15 capsules,Sample Lifesciences,19.00,18.00,11.90,16.89,6,yes
+Sample Tru Furo 85,Furosemide,40 mg,Capsule,Strip of 10 capsules,Sample Lifesciences,30.00,27.00,20.43,27.35,131,yes
+Sample Jyoti VitB 50,Vitamin B Complex,Standard,Tablet,Strip of 15 tablets,Sample Meditech,36.00,33.00,20.93,30.78,83,no
+Sample Amlo DS 21,Amlodipine,2.5 mg,Capsule,Strip of 15 capsules,Sample Pharma F,53.00,46.00,31.50,45.13,85,yes
+Sample MoxiEye Fast 71,Moxifloxacin Eye Drops,0.5%,Drops,10 ml bottle,Sample Pharma B,137.00,130.00,91.28,114.14,124,yes
+Sample AmoxClav SR 55,Amoxicillin + Clavulanic Acid,625 mg,Capsule,Strip of 10 capsules,Sample Pharma C,169.00,0,117.99,158.03,14,yes
+Sample Sample Aspi 65,Aspirin,75 mg,Capsule,Strip of 10 capsules,Sample Pharma E,16.00,0,11.05,14.69,18,yes
+Sample Nova Bude 42,Budesonide,0.5 mg/2 ml,Sachet,1 g sachet,Sample Meditech,322.00,290.00,224.52,287.71,82,yes
+Sample Sample AcecloP 69,Aceclofenac + Paracetamol,100 mg + 325 mg,Capsule,Strip of 15 capsules,Sample Pharma F,100.00,87.00,68.92,93.88,134,yes
+Sample Salbu DS 77,Salbutamol,2.5 mg/2.5 ml,Sachet,21 g sachet,Sample Care Labs,117.00,0,79.43,105.54,0,yes
+Sample Doxy SR 48,Doxycycline,100 mg,Capsule,Strip of 15 capsules,Sample Pharma D,44.00,39.00,30.12,40.62,52,yes
+Sample Med VitB 41,Vitamin B Complex,Standard,Capsule,Strip of 15 capsules,Sample Pharma E,55.00,50.00,32.42,46.81,84,no
+Sample Life Mero 47,Meropenem,500 mg,Injection,Pre-filled syringe,Sample Pharma B,362.00,328.00,215.44,304.68,74,yes
+Sample VitB Gold 79,Vitamin B Complex,Standard,Tablet,Strip of 15 tablets,Sample Care Labs,62.00,59.00,37.96,57.64,0,no
+Sample Ondan Fast 82,Ondansetron,4 mg,Capsule,Strip of 10 capsules,Sample Pharma F,80.00,0,52.26,67.21,109,yes
+Sample Well IronA 32,Ferrous Ascorbate,100 mg,Tablet,Strip of 10 tablets,Sample Pharma E,84.00,73.00,50.63,74.52,105,no
+Sample Ondan Prime 41,Ondansetron,4 mg,Tablet,Strip of 6 tablets,Sample Meditech,43.00,37.00,26.48,36.35,79,yes
+Sample Cure CMC 57,Carboxymethylcellulose Drops,0.5%,Sachet,21 g sachet,Sample Pharma A,196.00,173.00,128.00,175.61,0,no
+Sample Thyro ER 35,Levothyroxine,75 mcg,Tablet,Strip of 15 tablets,Sample Pharma C,122.00,0,74.32,105.42,28,yes
+Sample Rosu Forte 66,Rosuvastatin,10 mg,Tablet,Strip of 15 tablets,Sample Pharma C,172.00,159.00,123.65,143.64,0,yes
+Sample Mero Max 32,Meropenem,1 g,Injection,Vial,Sample Pharma C,754.00,690.00,518.40,618.64,37,yes
+Sample Povi Care 16,Povidone Iodine,5%,Gel,30 g tube,Sample Pharma G,111.00,103.00,78.24,99.97,73,no
+Sample Sample MoxiEye 84,Moxifloxacin Eye Drops,0.5%,Sachet,1 g sachet,Sample Pharma G,108.00,95.00,66.72,100.18,113,yes
+Sample Well IronA 81,Ferrous Ascorbate,100 mg,Tablet,Strip of 10 tablets,Sample Care Labs,147.00,128.00,98.23,136.57,27,no
+Sample Mero Prime 43,Meropenem,500 mg,IV Infusion,100 ml bottle,Sample Pharma B,421.00,393.00,272.82,369.88,119,yes
+Sample Cefix Max 35,Cefixime,50 mg/5 ml,Tablet,Strip of 10 tablets,Sample Care Labs,88.00,84.00,58.16,75.75,28,yes
+Sample Panto Care 45,Pantoprazole,20 mg,Tablet,Strip of 10 tablets,Sample Lifesciences,77.00,72.00,48.31,71.37,35,yes
+Sample Atorva Plus 80,Atorvastatin,40 mg,Capsule,Strip of 15 capsules,Sample Pharma G,159.00,149.00,112.68,134.12,91,yes
+Sample Kaveri Para 48,Paracetamol,500 mg,Capsule,Strip of 10 capsules,Sample Pharma G,22.00,0,13.32,20.17,59,no
+Sample Ondan Fast 68,Ondansetron,4 mg,Tablet,Strip of 10 tablets,Sample Pharma E,83.00,0,58.33,74.25,56,yes
+Sample Folic Max 28,Folic Acid,5 mg,Capsule,Strip of 10 capsules,Sample Pharma A,20.00,18.00,11.66,18.76,0,no
+Sample Para Max 35,Paracetamol,250 mg/5 ml,Capsule,Strip of 10 capsules,Sample Pharma C,23.00,21.00,15.87,21.08,34,no
+Sample ORS Fast 64,Oral rehydration salts,4.2 g,Drops,10 ml bottle,Sample Pharma A,20.00,0,13.62,17.77,38,no
+Sample AmoxClav Gold 95,Amoxicillin + Clavulanic Acid,625 mg,Tablet,Strip of 6 tablets,Sample Lifesciences,311.00,299.00,218.16,260.20,125,yes
+Sample Kaveri Beta 87,Betamethasone,0.05%,Cream,15 g tube,Sample Pharma E,55.00,49.00,32.46,45.40,0,yes
+Sample Sample Bude 75,Budesonide,0.5 mg/2 ml,Sachet,1 g sachet,Sample Pharma C,166.00,0,98.10,146.62,105,yes
+Sample Cure Amlo 22,Amlodipine,10 mg,Tablet,Strip of 15 tablets,Sample Pharma E,58.00,51.00,36.43,52.48,0,yes
+Sample Mero Fast 58,Meropenem,1 g,IV Infusion,500 ml bottle,Sample Pharma F,781.00,735.00,555.50,724.94,0,yes
+Sample Zen VitB 41,Vitamin B Complex,Standard,Tablet,Strip of 6 tablets,Sample Pharma G,45.00,41.00,31.10,39.09,0,no
+Sample Azi Pro 58,Azithromycin,500 mg,Tablet,Strip of 15 tablets,Sample Pharma E,171.00,0,120.85,157.97,29,yes
+Sample Domp Pro 69,Domperidone,10 mg,Tablet,Strip of 10 tablets,Sample Pharma B,29.00,0,18.64,25.16,94,yes
+Sample Aspi Safe 53,Aspirin,75 mg,Tablet,Strip of 6 tablets,Sample Care Labs,15.00,14.00,8.79,14.17,0,yes
+Sample Surya Ibu 88,Ibuprofen,600 mg,Capsule,Strip of 15 capsules,Sample Pharma F,35.00,0,22.65,32.32,0,no
+Sample Cetz DS 31,Cetirizine,5 mg,Capsule,Strip of 10 capsules,Sample Lifesciences,25.00,22.00,15.41,22.80,104,no
+Sample Azi ER 95,Azithromycin,500 mg,Tablet,Strip of 15 tablets,Sample Pharma B,101.00,89.00,66.16,87.65,18,yes
+Sample Med ORS 42,Oral rehydration salts,21 g,Drops,10 ml bottle,Sample Care Labs,16.00,14.00,9.81,14.19,0,no
+Sample Arogya Ibu 87,Ibuprofen,400 mg,Capsule,Strip of 10 capsules,Sample Pharma G,41.00,0,28.43,33.68,0,no
+Sample VitB SR 47,Vitamin B Complex,Standard,Capsule,Strip of 15 capsules,Sample Pharma A,40.00,38.00,28.12,35.56,105,no
+Sample Zen VitB 94,Vitamin B Complex,Standard,Capsule,Strip of 15 capsules,Sample Pharma C,45.00,42.00,28.95,38.84,122,no
+Sample Surya VitC 98,Vitamin C,500 mg,Capsule,Strip of 10 capsules,Sample Pharma F,25.00,23.00,17.33,22.54,109,no
+Sample Med Losar 68,Losartan,25 mg,Tablet,Strip of 15 tablets,Sample Pharma F,77.00,68.00,46.50,68.27,115,yes
+Sample Zen Sucra 77,Sucralfate,1 g/5 ml,Suspension,60 ml bottle,Sample Pharma D,179.00,171.00,115.35,153.93,120,yes
+Sample Cure Zinc 54,Zinc Sulphate,20 mg,Tablet,Strip of 6 tablets,Sample Pharma B,36.00,34.00,21.02,33.75,8,no
+Sample Amlo Kid 59,Amlodipine,10 mg,Tablet,Strip of 6 tablets,Sample Meditech,45.00,42.00,29.87,41.95,118,yes
+Sample Bude Max 54,Budesonide,200 mcg,Inhaler,200 MD inhaler,Sample Pharma C,219.00,209.00,146.41,195.53,45,yes
+Sample Kaveri Cipro 43,Ciprofloxacin,250 mg,Capsule,Strip of 15 capsules,Sample Pharma E,60.00,56.00,40.23,54.39,0,yes
+Sample Terbi SR 24,Terbinafine,1%,Ointment,10 g tube,Sample Pharma B,187.00,0,113.60,157.59,45,yes
+Sample Tru CalD 64,Calcium + Vitamin D3,500 mg + 250 IU,Capsule,Strip of 10 capsules,Sample Pharma C,152.00,132.00,100.13,133.57,80,no
+Sample Metf Safe 28,Metformin,1000 mg,Tablet,Strip of 15 tablets,Sample Pharma A,37.00,34.00,21.73,33.85,41,yes
+Sample Clopi DS 57,Clopidogrel,75 mg,Tablet,Strip of 15 tablets,Sample Pharma D,98.00,91.00,70.53,83.95,0,yes
+Sample Bude Plus 61,Budesonide,200 mcg,Sachet,21 g sachet,Sample Pharma B,199.00,179.00,134.19,167.76,39,yes
+Sample Sample Panto 69,Pantoprazole,40 mg,Tablet,Strip of 10 tablets,Sample Pharma F,82.00,71.00,49.26,69.80,83,yes
+Sample Omez Kid 11,Omeprazole,20 mg,Tablet,Strip of 6 tablets,Sample Pharma A,61.00,0,43.60,53.64,120,yes
+Sample Metf Care 25,Metformin,1000 mg,Capsule,Strip of 10 capsules,Sample Care Labs,28.00,25.00,17.02,23.62,9,yes
+Sample Bude MD 21,Budesonide,200 mcg,Inhaler,200 MD inhaler,Sample Pharma A,152.00,0,102.47,127.66,0,yes
+Sample Zinc SR 50,Zinc Sulphate,50 mg,Capsule,Strip of 15 capsules,Sample Pharma C,48.00,0,30.52,40.81,135,no
+Sample Tru CalD 34,Calcium + Vitamin D3,500 mg + 250 IU,Capsule,Strip of 10 capsules,Sample Pharma G,83.00,75.00,57.98,73.35,10,no
+Sample Sample Doxy 20,Doxycycline,100 mg,Tablet,Strip of 10 tablets,Sample Pharma G,75.00,0,51.12,69.65,0,yes
+Sample CalD MD 61,Calcium + Vitamin D3,500 mg + 250 IU,Tablet,Strip of 10 tablets,Sample Pharma A,112.00,99.00,69.18,99.13,0,no
+Sample Kaveri Furo 97,Furosemide,40 mg,Capsule,Strip of 10 capsules,Sample Pharma A,18.00,0,11.44,17.00,0,yes
+Sample Apex Levocet 39,Levocetirizine,10 mg,Capsule,Strip of 15 capsules,Sample Pharma E,63.00,0,37.56,57.51,25,yes
+Sample Dexa Kid 74,Dexamethasone,4 mg/ml,Injection,Vial,Sample Pharma B,21.00,19.00,14.99,17.83,105,yes
+Sample Thyro DS 75,Levothyroxine,100 mcg,Tablet,Strip of 10 tablets,Sample Pharma F,106.00,100.00,68.97,88.28,76,yes
+Sample Tru Doxy 35,Doxycycline,100 mg,Capsule,Strip of 10 capsules,Sample Pharma B,93.00,0,65.23,82.48,0,yes
+Sample Metro Kid 37,Metronidazole,200 mg,Capsule,Strip of 10 capsules,Sample Pharma E,38.00,36.00,24.27,31.74,14,yes
+Sample Apex MoxiEye 26,Moxifloxacin Eye Drops,0.5%,Sachet,21 g sachet,Sample Meditech,114.00,105.00,66.82,100.97,19,yes
+Sample Well Terbi 83,Terbinafine,1%,Cream,15 g tube,Sample Meditech,148.00,135.00,98.97,125.88,103,yes
+Sample Well Thyro 84,Levothyroxine,100 mcg,Tablet,Strip of 15 tablets,Sample Pharma E,149.00,0,98.07,126.70,27,yes
+Sample Cefix Max 88,Cefixime,50 mg/5 ml,Tablet,Strip of 10 tablets,Sample Pharma F,126.00,0,73.84,112.03,82,yes
+Sample Alben Plus 75,Albendazole,200 mg/5 ml,Tablet,Strip of 15 tablets,Sample Meditech,39.00,34.00,26.19,35.12,61,yes
+Sample Rosu Max 29,Rosuvastatin,20 mg,Capsule,Strip of 10 capsules,Sample Pharma E,136.00,127.00,87.80,124.60,62,yes
+Sample Apex Beta 40,Betamethasone,0.1%,Cream,15 g tube,Sample Care Labs,66.00,60.00,38.70,58.66,0,yes
+Sample Med Zinc 61,Zinc Sulphate,20 mg,Tablet,Strip of 15 tablets,Sample Pharma B,45.00,0,30.87,38.18,39,no
+Sample VitC Fast 28,Vitamin C,500 mg,Tablet,Strip of 6 tablets,Sample Pharma A,47.00,42.00,32.51,39.06,62,no
+Sample Nova Ibu 65,Ibuprofen,200 mg,Capsule,Strip of 15 capsules,Sample Pharma B,44.00,40.00,30.44,39.78,137,no
+Sample Doxy Prime 16,Doxycycline,100 mg,Capsule,Strip of 15 capsules,Sample Meditech,77.00,69.00,47.18,63.93,120,yes
+Sample CalD Max 40,Calcium + Vitamin D3,500 mg + 250 IU,Capsule,Strip of 10 capsules,Sample Care Labs,151.00,0,99.38,137.67,24,no
+Sample Arogya Keto 81,Ketoconazole,2%,Gel,30 g tube,Sample Care Labs,102.00,97.00,66.49,93.33,20,no
+Sample Rabe Care 16,Rabeprazole,20 mg,Tablet,Strip of 6 tablets,Sample Pharma E,100.00,88.00,70.67,89.56,0,yes
+Sample OfloOZ Prime 85,Ofloxacin + Ornidazole,200 mg + 500 mg,Tablet,Strip of 10 tablets,Sample Pharma B,158.00,141.00,100.77,148.06,101,yes
+Sample Nova Terbi 21,Terbinafine,250 mg,Gel,30 g tube,Sample Pharma F,187.00,169.00,128.16,164.63,92,yes
+Sample Rabe Max 28,Rabeprazole,20 mg,Capsule,Strip of 10 capsules,Sample Lifesciences,81.00,73.00,50.26,69.60,68,yes
+Sample Sample ORS 11,Oral rehydration salts,21 g,Drops,15 ml bottle,Sample Pharma D,19.00,18.00,11.84,17.36,0,no
+Sample Dexa ER 71,Dexamethasone,4 mg/ml,IV Infusion,100 ml bottle,Sample Pharma B,20.00,17.00,14.08,17.67,132,yes
+Sample Jyoti Salbu 23,Salbutamol,100 mcg,Drops,10 ml bottle,Sample Pharma F,118.00,102.00,84.64,109.14,117,yes
+Sample VitB Relief 73,Vitamin B Complex,Standard,Tablet,Strip of 6 tablets,Sample Pharma B,35.00,34.00,23.70,30.83,59,no
+Sample Tru Dexa 59,Dexamethasone,4 mg/ml,IV Infusion,100 ml bottle,Sample Pharma E,22.00,21.00,14.49,18.50,18,yes
+Sample Jyoti Glime 50,Glimepiride,1 mg,Tablet,Strip of 15 tablets,Sample Pharma B,80.00,72.00,50.94,69.75,0,yes
+Sample Zen Bude 21,Budesonide,200 mcg,Inhaler,200 MD inhaler,Sample Pharma G,248.00,219.00,166.44,227.23,39,yes
+Sample Sample ORS 34,Oral rehydration salts,4.2 g,Sachet,21 g sachet,Sample Pharma F,22.00,19.00,13.57,20.22,25,no
+Sample Tru OfloOZ 28,Ofloxacin + Ornidazole,200 mg + 500 mg,Capsule,Strip of 15 capsules,Sample Pharma F,146.00,132.00,90.38,129.75,117,yes
+Sample Panto MD 15,Pantoprazole,40 mg,Capsule,Strip of 10 capsules,Sample Pharma C,95.00,84.00,67.98,79.34,54,yes
+Sample Ibu Max 49,Ibuprofen,600 mg,Capsule,Strip of 15 capsules,Sample Pharma G,44.00,0,29.10,40.41,41,no
+Sample Folic Care 73,Folic Acid,5 mg,Capsule,Strip of 15 capsules,Sample Pharma F,19.00,18.00,11.09,15.68,91,no
+Sample Aspi DS 66,Aspirin,75 mg,Capsule,Strip of 15 capsules,Sample Lifesciences,23.00,20.00,14.45,20.98,0,yes
+Sample Apex ORS 30,Oral rehydration salts,4.2 g,Drops,10 ml bottle,Sample Pharma C,18.00,16.00,12.18,16.28,0,no
+Sample Arogya Bude 90,Budesonide,0.5 mg/2 ml,Inhaler,200 MD inhaler,Sample Pharma E,189.00,0,116.45,165.09,104,yes
+Sample AmoxClav Gold 83,Amoxicillin + Clavulanic Acid,1.2 g,Tablet,Strip of 10 tablets,Sample Meditech,144.00,0,102.18,126.05,0,yes
+Sample Apex NS 27,Normal Saline 0.9%,500 ml,IV Infusion,500 ml bottle,Sample Pharma C,48.00,41.00,29.31,40.57,51,yes
+Sample MontLC Relief 26,Montelukast + Levocetirizine,10 mg + 5 mg,Capsule,Strip of 15 capsules,Sample Pharma G,174.00,164.00,116.13,145.74,93,yes
+Sample Tru PipTazo 34,Piperacillin + Tazobactam,4.5 g,Injection,Vial,Sample Pharma A,326.00,0,210.06,299.10,77,yes
+Sample Cetz MD 26,Cetirizine,5 mg,Capsule,Strip of 15 capsules,Sample Pharma A,36.00,34.00,21.81,31.95,77,no
+Sample Life Rosu 76,Rosuvastatin,20 mg,Capsule,Strip of 15 capsules,Sample Pharma C,122.00,107.00,86.12,103.55,0,yes
+Sample VitC DS 33,Vitamin C,500 mg,Capsule,Strip of 15 capsules,Sample Pharma E,33.00,29.00,20.87,27.14,115,no
+Sample Sample MoxiEye 14,Moxifloxacin Eye Drops,0.5%,Sachet,21 g sachet,Sample Pharma D,132.00,114.00,94.87,118.98,5,yes
+Sample Atorva Kid 76,Atorvastatin,40 mg,Tablet,Strip of 10 tablets,Sample Pharma B,124.00,114.00,85.79,114.65,77,yes
+Sample AmbroG ER 81,Ambroxol + Guaifenesin,30 mg/5 ml,Syrup,60 ml bottle,Sample Pharma C,127.00,0,84.87,107.62,18,no
+Sample Levocet Gold 44,Levocetirizine,10 mg,Capsule,Strip of 15 capsules,Sample Care Labs,37.00,0,25.73,34.06,0,yes
+Sample OfloOZ Relief 55,Ofloxacin + Ornidazole,200 mg + 500 mg,Tablet,Strip of 10 tablets,Sample Meditech,184.00,0,130.09,155.24,96,yes
+Sample Surya VitC 32,Vitamin C,500 mg,Tablet,Strip of 10 tablets,Sample Pharma E,44.00,41.00,26.74,39.44,138,no
+Sample MoxiEye Plus 47,Moxifloxacin Eye Drops,0.5%,Drops,10 ml bottle,Sample Pharma F,123.00,106.00,73.85,107.18,0,yes
+Sample Jyoti Levocet 42,Levocetirizine,5 mg,Tablet,Strip of 15 tablets,Sample Pharma B,35.00,32.00,21.65,30.29,128,yes
+Sample MontLC Pro 72,Montelukast + Levocetirizine,10 mg + 5 mg,Tablet,Strip of 15 tablets,Sample Pharma B,207.00,185.00,122.50,184.17,0,yes
+Sample Sample Keto 94,Ketoconazole,2%,Ointment,20 g tube,Sample Pharma A,105.00,91.00,70.17,90.44,76,no
+Sample Jyoti Telmi 59,Telmisartan,40 mg,Tablet,Strip of 15 tablets,Sample Care Labs,151.00,143.00,103.63,140.65,5,yes
+Sample Med AmbroG 58,Ambroxol + Guaifenesin,30 mg/5 ml,Suspension,60 ml bottle,Sample Pharma F,69.00,65.00,47.94,63.80,2,no
+Sample Keto Relief 64,Ketoconazole,2%,Ointment,10 g tube,Sample Pharma F,103.00,89.00,70.18,88.98,117,no
+Sample Med Atorva 49,Atorvastatin,10 mg,Capsule,Strip of 15 capsules,Sample Pharma E,87.00,77.00,56.23,74.15,124,yes
+Sample NS SR 14,Normal Saline 0.9%,100 ml,Injection,Pre-filled syringe,Sample Care Labs,56.00,51.00,35.94,49.09,0,yes
+Sample Surya Salbu 73,Salbutamol,2.5 mg/2.5 ml,Sachet,1 g sachet,Sample Pharma C,136.00,124.00,94.74,115.63,0,yes
+Sample Cetz Max 31,Cetirizine,5 mg,Tablet,Strip of 6 tablets,Sample Pharma A,33.00,30.00,22.35,31.29,133,no
+Sample AcecloP DS 12,Aceclofenac + Paracetamol,100 mg + 325 mg,Tablet,Strip of 10 tablets,Sample Meditech,93.00,87.00,56.94,82.48,136,yes
+Sample Salbu Prime 42,Salbutamol,100 mcg,Sachet,21 g sachet,Sample Meditech,185.00,163.00,118.81,156.66,77,yes
+Sample Well Mero 62,Meropenem,1 g,Injection,Vial,Sample Pharma C,410.00,378.00,290.87,338.22,27,yes
+Sample PipTazo Fast 93,Piperacillin + Tazobactam,4.5 g,Injection,Vial,Sample Pharma B,283.00,0,164.89,268.41,139,yes
+Sample Salbu DS 95,Salbutamol,2.5 mg/2.5 ml,Drops,15 ml bottle,Sample Pharma A,101.00,88.00,63.20,89.35,81,yes
+Sample Rosu MD 88,Rosuvastatin,10 mg,Capsule,Strip of 15 capsules,Sample Pharma B,134.00,129.00,80.68,109.92,41,yes
+Sample Cetz DS 93,Cetirizine,10 mg,Capsule,Strip of 10 capsules,Sample Pharma A,32.00,28.00,21.61,29.26,44,no
+Sample Life Furo 11,Furosemide,40 mg,Capsule,Strip of 10 capsules,Sample Pharma G,28.00,0,19.72,26.06,1,yes
+Sample Atorva ER 79,Atorvastatin,40 mg,Capsule,Strip of 15 capsules,Sample Lifesciences,89.00,77.00,58.57,73.11,103,yes
+Sample PipTazo Relief 26,Piperacillin + Tazobactam,4.5 g,Injection,Vial,Sample Pharma A,334.00,300.00,219.97,288.48,102,yes
+Sample Sample Folic 66,Folic Acid,5 mg,Tablet,Strip of 10 tablets,Sample Pharma A,18.00,16.00,12.16,15.79,93,no
+Sample Levocet Pro 43,Levocetirizine,5 mg,Capsule,Strip of 15 capsules,Sample Pharma G,47.00,44.00,28.55,38.92,131,yes
+Sample Cipro MD 51,Ciprofloxacin,500 mg,Tablet,Strip of 6 tablets,Sample Lifesciences,60.00,0,36.71,50.35,24,yes
+Sample Tru Aspi 10,Aspirin,150 mg,Capsule,Strip of 10 capsules,Sample Pharma E,18.00,16.00,11.87,15.81,16,yes
+Sample Life VitB 32,Vitamin B Complex,Standard,Tablet,Strip of 10 tablets,Sample Pharma C,34.00,30.00,21.44,31.88,6,no
+Sample AmoxClav Forte 64,Amoxicillin + Clavulanic Acid,625 mg,Capsule,Strip of 15 capsules,Sample Care Labs,199.00,175.00,119.05,188.46,0,yes
+Sample Tru Metf 44,Metformin,850 mg,Capsule,Strip of 10 capsules,Sample Pharma B,26.00,24.00,18.48,22.46,60,yes
+Sample Ceftri Forte 80,Ceftriaxone,500 mg,IV Infusion,500 ml bottle,Sample Meditech,121.00,112.00,76.66,110.81,0,yes
+Sample Nova MontLC 28,Montelukast + Levocetirizine,10 mg + 5 mg,Capsule,Strip of 15 capsules,Sample Pharma C,164.00,156.00,96.45,155.31,23,yes
+Sample Tru NS 47,Normal Saline 0.9%,100 ml,IV Infusion,500 ml bottle,Sample Care Labs,44.00,0,29.36,37.84,47,yes
+Sample Cure Ibu 52,Ibuprofen,200 mg,Capsule,Strip of 10 capsules,Sample Pharma C,27.00,24.00,17.69,24.21,88,no
+Sample Omez Fast 18,Omeprazole,40 mg,Capsule,Strip of 15 capsules,Sample Pharma C,57.00,52.00,39.76,50.22,134,yes
+Sample Well Domp 97,Domperidone,10 mg,Capsule,Strip of 15 capsules,Sample Pharma F,46.00,43.00,30.09,40.79,3,yes
+Sample Med Losar 77,Losartan,25 mg,Capsule,Strip of 15 capsules,Sample Pharma E,57.00,50.00,35.85,48.21,69,yes
+Sample Cure Metro 45,Metronidazole,400 mg,Tablet,Strip of 10 tablets,Sample Pharma F,23.00,20.00,14.80,21.59,58,yes
+Sample Tru Dexa 70,Dexamethasone,4 mg/ml,IV Infusion,100 ml bottle,Sample Care Labs,29.00,0,19.18,27.47,42,yes
+Sample Para Fast 45,Paracetamol,125 mg/5 ml,Tablet,Strip of 10 tablets,Sample Pharma B,23.00,21.00,16.43,21.71,0,no
+Sample Nova Cipro 85,Ciprofloxacin,250 mg,Tablet,Strip of 10 tablets,Sample Pharma B,81.00,77.00,54.49,71.36,0,yes
+Sample Para Fast 91,Paracetamol,500 mg,Capsule,Strip of 10 capsules,Sample Pharma B,15.00,13.00,9.32,13.35,8,no
+Sample Zen CalD 57,Calcium + Vitamin D3,500 mg + 250 IU,Capsule,Strip of 15 capsules,Sample Pharma A,69.00,60.00,47.85,60.58,32,no
+Sample Thyro Fast 95,Levothyroxine,75 mcg,Tablet,Strip of 6 tablets,Sample Pharma A,151.00,143.00,89.00,137.11,53,yes
+Sample Apex Beta 68,Betamethasone,0.1%,Gel,20 g tube,Sample Pharma F,54.00,47.00,37.15,49.37,123,yes
+Sample OfloOZ Gold 20,Ofloxacin + Ornidazole,200 mg + 500 mg,Tablet,Strip of 10 tablets,Sample Pharma A,140.00,134.00,95.67,125.74,116,yes
+Sample Kaveri Omez 61,Omeprazole,20 mg,Capsule,Strip of 15 capsules,Sample Pharma G,65.00,62.00,39.37,56.75,81,yes
+Sample Levocet Care 87,Levocetirizine,10 mg,Capsule,Strip of 15 capsules,Sample Care Labs,74.00,65.00,47.17,61.25,88,yes
+Sample Neev AcecloP 87,Aceclofenac + Paracetamol,100 mg + 325 mg,Tablet,Strip of 6 tablets,Sample Meditech,77.00,73.00,48.02,68.45,120,yes
+Sample VitB Plus 36,Vitamin B Complex,Standard,Tablet,Strip of 15 tablets,Sample Pharma D,56.00,0,39.35,48.62,125,no
+Sample CMC Relief 11,Carboxymethylcellulose Drops,0.5%,Inhaler,200 MD inhaler,Sample Pharma A,126.00,110.00,87.84,116.48,119,no
+Sample Neev Mero 80,Meropenem,1 g,Injection,Vial,Sample Meditech,410.00,371.00,290.66,372.03,95,yes
+Sample Med Atorva 69,Atorvastatin,40 mg,Tablet,Strip of 10 tablets,Sample Pharma C,162.00,0,113.54,145.03,18,yes
+Sample Doxy Safe 25,Doxycycline,100 mg,Capsule,Strip of 15 capsules,Sample Pharma A,54.00,51.00,36.38,44.37,0,yes
+Sample CalD SR 66,Calcium + Vitamin D3,500 mg + 250 IU,Tablet,Strip of 6 tablets,Sample Pharma G,115.00,110.00,81.57,98.71,32,no
+Sample Beta MD 95,Betamethasone,0.1%,Ointment,20 g tube,Sample Meditech,57.00,51.00,37.18,49.42,0,yes
+Sample Salbu Gold 26,Salbutamol,2.5 mg/2.5 ml,Inhaler,200 MD inhaler,Sample Pharma E,203.00,192.00,144.19,168.88,70,yes
+Sample Cure Ondan 44,Ondansetron,4 mg,Capsule,Strip of 10 capsules,Sample Pharma E,41.00,39.00,25.61,36.37,117,yes
+Sample Cure Telmi 15,Telmisartan,40 mg,Capsule,Strip of 10 capsules,Sample Pharma G,84.00,72.00,59.38,69.19,67,yes
+Sample Apex Aspi 11,Aspirin,150 mg,Tablet,Strip of 6 tablets,Sample Pharma E,13.00,0,9.02,12.01,0,yes
+Sample Azi Max 68,Azithromycin,250 mg,Tablet,Strip of 15 tablets,Sample Pharma F,129.00,115.00,78.21,115.73,71,yes
+Sample Cure Cipro 27,Ciprofloxacin,500 mg,Capsule,Strip of 15 capsules,Sample Pharma F,79.00,74.00,48.86,73.92,84,yes
+Sample Med VitB 97,Vitamin B Complex,Standard,Capsule,Strip of 15 capsules,Sample Pharma F,57.00,50.00,40.62,51.48,129,no
+Sample Jyoti Glime 51,Glimepiride,4 mg,Tablet,Strip of 10 tablets,Sample Pharma A,100.00,0,66.97,83.30,93,yes
+Sample Well Cipro 45,Ciprofloxacin,500 mg,Tablet,Strip of 6 tablets,Sample Pharma C,49.00,45.00,28.86,44.94,0,yes
+Sample Zinc Forte 91,Zinc Sulphate,50 mg,Capsule,Strip of 10 capsules,Sample Pharma D,55.00,0,38.10,49.46,15,no
+Sample Furo Gold 61,Furosemide,40 mg,Capsule,Strip of 10 capsules,Sample Pharma D,16.00,15.00,10.66,15.18,99,yes
+Sample Kaveri Glime 45,Glimepiride,2 mg,Tablet,Strip of 15 tablets,Sample Pharma C,106.00,95.00,66.50,95.62,0,yes
+Sample Sample VitB 39,Vitamin B Complex,Standard,Capsule,Strip of 10 capsules,Sample Pharma F,63.00,0,38.95,58.84,81,no
+Sample Metf Forte 98,Metformin,500 mg,Tablet,Strip of 10 tablets,Sample Pharma G,53.00,46.00,35.39,46.70,60,yes
+Sample Med Doxy 99,Doxycycline,100 mg,Tablet,Strip of 15 tablets,Sample Pharma D,83.00,77.00,52.89,69.37,14,yes
+Sample Jyoti Cipro 39,Ciprofloxacin,500 mg,Capsule,Strip of 10 capsules,Sample Pharma D,55.00,49.00,35.22,49.45,0,yes
+Sample NS Max 58,Normal Saline 0.9%,500 ml,Injection,Pre-filled syringe,Sample Pharma D,49.00,0,30.40,46.31,26,yes
+Sample Sucra SR 22,Sucralfate,1 g/5 ml,Syrup,170 ml bottle,Sample Lifesciences,212.00,186.00,123.91,176.81,94,yes
+Sample Zen Ondan 93,Ondansetron,4 mg,Capsule,Strip of 10 capsules,Sample Pharma B,70.00,64.00,50.30,60.00,102,yes
+Sample OfloOZ DS 29,Ofloxacin + Ornidazole,200 mg + 500 mg,Capsule,Strip of 15 capsules,Sample Pharma B,162.00,148.00,109.64,135.36,52,yes
+Sample Atorva Fast 89,Atorvastatin,40 mg,Capsule,Strip of 15 capsules,Sample Care Labs,158.00,140.00,105.29,148.89,117,yes
+Sample Beta SR 88,Betamethasone,0.05%,Gel,30 g tube,Sample Pharma B,47.00,43.00,33.68,41.31,110,yes
+Sample Doxy Care 99,Doxycycline,100 mg,Tablet,Strip of 6 tablets,Sample Pharma D,91.00,0,56.39,83.78,25,yes
+Sample Heal Alben 76,Albendazole,200 mg/5 ml,Tablet,Strip of 6 tablets,Sample Pharma A,31.00,30.00,19.82,27.70,83,yes
+Sample Keto Forte 22,Ketoconazole,2%,Ointment,10 g tube,Sample Pharma D,109.00,102.00,72.14,90.61,0,no
+Sample Terbi Max 73,Terbinafine,1%,Gel,30 g tube,Sample Pharma C,179.00,168.00,110.61,149.57,16,yes
+Sample Metf Safe 16,Metformin,500 mg,Tablet,Strip of 15 tablets,Sample Pharma G,38.00,0,25.66,32.95,99,yes
+Sample Omez Relief 54,Omeprazole,40 mg,Capsule,Strip of 10 capsules,Sample Pharma D,61.00,53.00,41.72,54.93,28,yes
+Sample Neev AcecloP 69,Aceclofenac + Paracetamol,100 mg + 325 mg,Tablet,Strip of 10 tablets,Sample Care Labs,55.00,49.00,32.88,47.54,21,yes
+Sample Life Amlo 78,Amlodipine,2.5 mg,Capsule,Strip of 15 capsules,Sample Care Labs,48.00,46.00,33.45,45.35,124,yes
+Sample Med VitB 47,Vitamin B Complex,Standard,Tablet,Strip of 15 tablets,Sample Pharma A,44.00,0,31.45,39.95,102,no
+Sample Life MoxiEye 31,Moxifloxacin Eye Drops,0.5%,Drops,10 ml bottle,Sample Care Labs,143.00,127.00,86.48,119.67,111,yes
+Sample Apex Cefix 82,Cefixime,100 mg,Capsule,Strip of 15 capsules,Sample Pharma E,121.00,0,84.03,108.43,60,yes
+Sample Jyoti Rabe 67,Rabeprazole,20 mg,Tablet,Strip of 10 tablets,Sample Pharma C,101.00,0,67.14,88.59,69,yes
+Sample Surya Salbu 17,Salbutamol,2.5 mg/2.5 ml,Inhaler,200 MD inhaler,Sample Pharma E,97.00,89.00,66.20,85.41,122,yes
+Sample Mero Gold 94,Meropenem,1 g,Injection,Vial,Sample Care Labs,484.00,418.00,298.14,431.12,85,yes
+Sample Well Bude 90,Budesonide,200 mcg,Inhaler,200 MD inhaler,Sample Lifesciences,182.00,160.00,127.42,169.13,0,yes
+Sample Ibu DS 47,Ibuprofen,400 mg,Tablet,Strip of 10 tablets,Sample Pharma E,23.00,20.00,14.14,19.50,0,no
+Sample MoxiEye Care 14,Moxifloxacin Eye Drops,0.5%,Drops,15 ml bottle,Sample Pharma C,189.00,180.00,121.93,174.60,5,yes
+Sample ORS Care 36,Oral rehydration salts,4.2 g,Sachet,1 g sachet,Sample Pharma E,29.00,27.00,17.34,27.05,114,no
+Sample Life Mero 59,Meropenem,1 g,Injection,Pre-filled syringe,Sample Pharma D,347.00,0,227.19,292.85,110,yes
+Sample Zen PipTazo 82,Piperacillin + Tazobactam,4.5 g,IV Infusion,100 ml bottle,Sample Pharma E,201.00,174.00,128.73,166.60,106,yes
+Sample Ondan ER 75,Ondansetron,8 mg,Tablet,Strip of 6 tablets,Sample Meditech,65.00,58.00,39.61,59.27,0,yes
+Sample MoxiEye ER 98,Moxifloxacin Eye Drops,0.5%,Inhaler,200 MD inhaler,Sample Pharma C,167.00,156.00,99.84,142.73,54,yes
+Sample Clopi Prime 38,Clopidogrel,75 mg,Capsule,Strip of 10 capsules,Sample Pharma D,123.00,0,85.19,114.65,8,yes
+Sample Arogya AmbroG 72,Ambroxol + Guaifenesin,30 mg/5 ml,Syrup,60 ml bottle,Sample Pharma D,139.00,121.00,96.42,123.53,38,no
+Sample Ibu SR 53,Ibuprofen,400 mg,Tablet,Strip of 6 tablets,Sample Meditech,43.00,38.00,25.29,36.87,21,no
+Sample Arogya Panto 65,Pantoprazole,20 mg,Tablet,Strip of 10 tablets,Sample Pharma B,107.00,101.00,75.14,100.81,42,yes
+Sample Med SilvS 57,Silver Sulfadiazine,1%,Gel,30 g tube,Sample Lifesciences,71.00,66.00,41.34,61.36,0,no
+Sample Jyoti VitC 69,Vitamin C,500 mg,Tablet,Strip of 10 tablets,Sample Pharma G,34.00,0,20.38,29.69,80,no
+Sample Surya IronA 33,Ferrous Ascorbate,100 mg,Tablet,Strip of 6 tablets,Sample Pharma F,124.00,0,72.56,106.92,0,no
+Sample Jyoti MoxiEye 26,Moxifloxacin Eye Drops,0.5%,Sachet,1 g sachet,Sample Lifesciences,182.00,163.00,118.75,150.66,13,yes
+Sample Telmi Relief 49,Telmisartan,40 mg,Capsule,Strip of 10 capsules,Sample Meditech,152.00,140.00,108.43,126.43,16,yes
+Sample Salbu Fast 38,Salbutamol,2.5 mg/2.5 ml,Sachet,21 g sachet,Sample Lifesciences,205.00,0,127.91,172.41,0,yes
+Sample Lactu Prime 98,Lactulose,10 g/15 ml,Suspension,60 ml bottle,Sample Lifesciences,126.00,0,87.97,108.16,52,no
+Sample Aspi Max 85,Aspirin,150 mg,Tablet,Strip of 15 tablets,Sample Meditech,28.00,25.00,16.94,25.55,7,yes
+Sample AmbroG Care 34,Ambroxol + Guaifenesin,30 mg/5 ml,Syrup,60 ml bottle,Sample Pharma D,124.00,0,85.75,115.10,21,no
+Sample Zen PipTazo 60,Piperacillin + Tazobactam,4.5 g,IV Infusion,500 ml bottle,Sample Care Labs,300.00,0,174.02,282.32,85,yes
+Sample RL Care 94,Ringer Lactate,500 ml,Injection,Pre-filled syringe,Sample Pharma C,49.00,0,29.56,44.85,19,yes
+Sample Kaveri Domp 53,Domperidone,10 mg,Capsule,Strip of 10 capsules,Sample Pharma E,32.00,28.00,22.21,30.17,54,yes
+Sample Keto Prime 39,Ketoconazole,2%,Ointment,10 g tube,Sample Meditech,159.00,144.00,101.09,136.42,12,no
+Sample MoxiEye Max 52,Moxifloxacin Eye Drops,0.5%,Drops,10 ml bottle,Sample Pharma G,189.00,171.00,133.21,174.07,46,yes
+Sample Neev NS 50,Normal Saline 0.9%,100 ml,Injection,Ampoule,Sample Pharma F,46.00,44.00,26.80,41.45,0,yes
+Sample Med Cipro 32,Ciprofloxacin,500 mg,Capsule,Strip of 10 capsules,Sample Pharma A,85.00,0,55.03,73.79,61,yes
+Sample Povi Gold 26,Povidone Iodine,10%,Gel,20 g tube,Sample Pharma F,89.00,0,54.49,78.41,89,no
+Sample Nova Aspi 97,Aspirin,75 mg,Tablet,Strip of 10 tablets,Sample Pharma B,25.00,0,15.07,22.28,0,yes
+Sample Heal Clopi 77,Clopidogrel,75 mg,Tablet,Strip of 15 tablets,Sample Meditech,86.00,75.00,58.28,72.52,121,yes
+Sample Jyoti Cefix 97,Cefixime,200 mg,Tablet,Strip of 6 tablets,Sample Lifesciences,89.00,83.00,54.60,81.63,16,yes
+Sample Well Ceftri 68,Ceftriaxone,1 g,IV Infusion,500 ml bottle,Sample Care Labs,112.00,98.00,79.91,95.77,64,yes
+Sample Arogya Cefix 56,Cefixime,100 mg,Tablet,Strip of 15 tablets,Sample Pharma E,96.00,87.00,61.50,87.51,81,yes
+Sample Heal Ceftri 86,Ceftriaxone,2 g,Injection,Pre-filled syringe,Sample Meditech,62.00,54.00,38.79,53.00,66,yes
+Sample Terbi Forte 60,Terbinafine,250 mg,Cream,15 g tube,Sample Pharma F,127.00,114.00,91.14,109.28,54,yes
+Sample VitB Gold 74,Vitamin B Complex,Standard,Tablet,Strip of 10 tablets,Sample Lifesciences,64.00,56.00,41.46,55.25,53,no
+Sample Surya Ceftri 89,Ceftriaxone,500 mg,IV Infusion,100 ml bottle,Sample Pharma G,77.00,66.00,45.41,67.40,4,yes
+Sample Well MoxiEye 32,Moxifloxacin Eye Drops,0.5%,Drops,10 ml bottle,Sample Pharma B,190.00,170.00,122.84,170.07,47,yes
+Sample Cure RL 67,Ringer Lactate,500 ml,Injection,Ampoule,Sample Pharma C,46.00,40.00,27.17,42.67,106,yes
+Sample Povi Forte 80,Povidone Iodine,5%,Cream,15 g tube,Sample Care Labs,66.00,62.00,38.92,59.24,76,no
+Sample NS Kid 39,Normal Saline 0.9%,100 ml,Injection,Vial,Sample Pharma A,54.00,48.00,37.35,49.12,95,yes
+Sample Life Salbu 86,Salbutamol,100 mcg,Drops,15 ml bottle,Sample Meditech,197.00,185.00,123.90,164.38,71,yes
+Sample Well Cipro 92,Ciprofloxacin,500 mg,Tablet,Strip of 10 tablets,Sample Pharma E,45.00,0,30.65,37.56,121,yes
+Sample Jyoti Furo 53,Furosemide,40 mg,Tablet,Strip of 10 tablets,Sample Pharma A,18.00,17.00,12.10,14.97,0,yes
+Sample Kaveri NS 99,Normal Saline 0.9%,500 ml,IV Infusion,500 ml bottle,Sample Pharma C,38.00,33.00,26.32,31.75,110,yes
+Sample Life VitC 64,Vitamin C,500 mg,Capsule,Strip of 15 capsules,Sample Pharma G,37.00,33.00,24.80,34.11,119,no
+Sample Panto DS 39,Pantoprazole,40 mg,Capsule,Strip of 15 capsules,Sample Pharma B,134.00,117.00,87.05,119.56,0,yes
+Sample Cure Furo 99,Furosemide,40 mg,Capsule,Strip of 10 capsules,Sample Lifesciences,25.00,0,15.81,21.40,0,yes
+Sample AcecloP Kid 70,Aceclofenac + Paracetamol,100 mg + 325 mg,Capsule,Strip of 15 capsules,Sample Meditech,92.00,87.00,56.26,83.95,103,yes
+Sample Heal Keto 74,Ketoconazole,2%,Cream,15 g tube,Sample Meditech,169.00,161.00,105.62,151.15,133,no
+Sample Metf Gold 27,Metformin,500 mg,Tablet,Strip of 6 tablets,Sample Pharma C,51.00,0,36.55,43.09,19,yes
+Sample Metf Prime 10,Metformin,500 mg,Tablet,Strip of 15 tablets,Sample Meditech,53.00,50.00,34.81,46.38,18,yes
+Sample Beta Plus 68,Betamethasone,0.05%,Cream,15 g tube,Sample Pharma D,46.00,43.00,27.36,40.55,0,yes
+Sample Surya Para 53,Paracetamol,125 mg/5 ml,Capsule,Strip of 10 capsules,Sample Pharma F,24.00,0,16.95,19.97,29,no
+Sample Nova Povi 75,Povidone Iodine,10%,Ointment,20 g tube,Sample Pharma D,54.00,50.00,38.25,47.62,33,no
+Sample Neev IronA 63,Ferrous Ascorbate,100 mg,Tablet,Strip of 6 tablets,Sample Pharma E,170.00,153.00,107.83,151.91,38,no
+Sample Kaveri Rosu 17,Rosuvastatin,5 mg,Tablet,Strip of 10 tablets,Sample Pharma F,168.00,149.00,111.55,152.83,66,yes
+Sample Cetz Safe 48,Cetirizine,5 mg,Capsule,Strip of 10 capsules,Sample Pharma F,22.00,19.00,15.50,18.23,0,no
+Sample Apex Omez 93,Omeprazole,40 mg,Capsule,Strip of 10 capsules,Sample Pharma B,82.00,74.00,49.85,77.81,133,yes
+Sample Doxy Max 17,Doxycycline,100 mg,Tablet,Strip of 6 tablets,Sample Pharma A,84.00,0,59.07,74.68,0,yes
+Sample Med Dexa 18,Dexamethasone,4 mg/ml,IV Infusion,100 ml bottle,Sample Pharma F,14.00,13.00,8.31,11.57,89,yes
+Sample Neev Diclo 22,Diclofenac,75 mg,Tablet,Strip of 15 tablets,Sample Pharma D,37.00,34.00,21.95,33.70,97,no
+Sample Furo DS 67,Furosemide,40 mg,Tablet,Strip of 6 tablets,Sample Pharma F,22.00,21.00,13.61,20.10,0,yes
+Sample Arogya Furo 40,Furosemide,40 mg,Tablet,Strip of 10 tablets,Sample Pharma A,21.00,0,12.48,18.84,0,yes
+Sample Life SilvS 90,Silver Sulfadiazine,1%,Gel,20 g tube,Sample Pharma F,79.00,74.00,54.70,72.43,128,no
+Sample Apex Omez 41,Omeprazole,40 mg,Tablet,Strip of 15 tablets,Sample Pharma D,69.00,60.00,48.31,65.18,98,yes
+Sample Tru AmoxClav 22,Amoxicillin + Clavulanic Acid,1.2 g,Tablet,Strip of 6 tablets,Sample Pharma B,224.00,199.00,137.70,197.93,82,yes
+Sample Kaveri Ibu 10,Ibuprofen,400 mg,Tablet,Strip of 15 tablets,Sample Meditech,41.00,37.00,27.53,33.84,89,no
+Sample Panto Gold 91,Pantoprazole,40 mg,Capsule,Strip of 15 capsules,Sample Pharma B,94.00,90.00,61.13,85.75,71,yes
+Sample Life Domp 99,Domperidone,10 mg,Tablet,Strip of 10 tablets,Sample Pharma E,45.00,41.00,29.83,40.06,5,yes
+Sample Surya MoxiEye 87,Moxifloxacin Eye Drops,0.5%,Drops,10 ml bottle,Sample Pharma G,226.00,198.00,157.47,208.07,117,yes
+Sample Arogya Azi 14,Azithromycin,100 mg/5 ml,Capsule,Strip of 15 capsules,Sample Pharma E,86.00,80.00,53.09,72.87,115,yes
+Sample VitC Pro 55,Vitamin C,500 mg,Capsule,Strip of 10 capsules,Sample Pharma F,41.00,38.00,26.38,34.76,49,no
+Sample Azi SR 25,Azithromycin,250 mg,Capsule,Strip of 15 capsules,Sample Pharma A,105.00,93.00,66.36,96.69,123,yes
+Sample Ondan Prime 30,Ondansetron,8 mg,Capsule,Strip of 15 capsules,Sample Pharma B,76.00,0,48.72,64.89,48,yes
+Sample Apex Bude 65,Budesonide,0.5 mg/2 ml,Drops,10 ml bottle,Sample Care Labs,191.00,170.00,112.00,164.92,54,yes
+Sample Jyoti CMC 19,Carboxymethylcellulose Drops,0.5%,Inhaler,200 MD inhaler,Sample Pharma G,139.00,0,91.89,121.53,83,no
+Sample Apex NS 32,Normal Saline 0.9%,500 ml,Injection,Ampoule,Sample Pharma B,34.00,0,21.46,31.94,123,yes
+Sample Zen Domp 86,Domperidone,10 mg,Tablet,Strip of 6 tablets,Sample Pharma A,31.00,29.00,20.23,28.42,12,yes
+Sample Med AcecloP 62,Aceclofenac + Paracetamol,100 mg + 325 mg,Capsule,Strip of 15 capsules,Sample Pharma A,56.00,53.00,39.83,46.39,55,yes
+Sample Beta Plus 10,Betamethasone,0.1%,Ointment,20 g tube,Sample Pharma E,42.00,39.00,29.10,38.82,102,yes
+Sample Glime Fast 95,Glimepiride,4 mg,Tablet,Strip of 6 tablets,Sample Pharma F,75.00,0,51.22,65.18,81,yes
+Sample Heal MoxiEye 92,Moxifloxacin Eye Drops,0.5%,Drops,10 ml bottle,Sample Pharma B,163.00,143.00,105.54,145.03,0,yes
+Sample Povi SR 92,Povidone Iodine,10%,Ointment,10 g tube,Sample Pharma G,62.00,53.00,37.56,58.19,114,no
+Sample Keto Pro 65,Ketoconazole,2%,Gel,20 g tube,Sample Pharma G,151.00,135.00,99.67,137.15,21,no
+Sample MontLC Max 65,Montelukast + Levocetirizine,10 mg + 5 mg,Capsule,Strip of 10 capsules,Sample Care Labs,198.00,0,125.89,168.46,20,yes
+Sample Neev ORS 43,Oral rehydration salts,4.2 g,Drops,10 ml bottle,Sample Pharma D,19.00,0,13.62,17.38,65,no
+Sample CMC Fast 77,Carboxymethylcellulose Drops,0.5%,Drops,15 ml bottle,Sample Meditech,168.00,0,115.09,152.25,16,no
+Sample Zen Thyro 26,Levothyroxine,100 mcg,Tablet,Strip of 10 tablets,Sample Pharma F,144.00,137.00,86.59,136.78,103,yes
+Sample Clopi Care 97,Clopidogrel,75 mg,Capsule,Strip of 10 capsules,Sample Lifesciences,77.00,73.00,46.60,67.69,63,yes
+Sample Sucra Kid 56,Sucralfate,1 g/5 ml,Suspension,100 ml bottle,Sample Pharma D,214.00,0,140.10,175.49,15,yes
+Sample Apex AmbroG 96,Ambroxol + Guaifenesin,30 mg/5 ml,Syrup,100 ml bottle,Sample Lifesciences,65.00,60.00,37.84,53.55,24,no
+Sample Metf Prime 19,Metformin,500 mg,Capsule,Strip of 15 capsules,Sample Lifesciences,48.00,44.00,28.27,41.61,3,yes
+Sample AmoxClav Fast 58,Amoxicillin + Clavulanic Acid,625 mg,Capsule,Strip of 15 capsules,Sample Pharma C,269.00,238.00,188.86,221.33,0,yes
+Sample Folic Max 86,Folic Acid,5 mg,Tablet,Strip of 15 tablets,Sample Pharma G,24.00,21.00,15.96,22.24,77,no
+Sample Cipro SR 20,Ciprofloxacin,250 mg,Tablet,Strip of 6 tablets,Sample Lifesciences,66.00,61.00,39.22,54.54,0,yes
+Sample Para Forte 19,Paracetamol,250 mg/5 ml,Tablet,Strip of 10 tablets,Sample Pharma C,28.00,25.00,20.05,25.56,0,no
+Sample Life Zinc 68,Zinc Sulphate,50 mg,Capsule,Strip of 10 capsules,Sample Pharma G,45.00,39.00,30.53,37.32,107,no
+Sample Zinc Kid 75,Zinc Sulphate,50 mg,Capsule,Strip of 15 capsules,Sample Meditech,33.00,31.00,19.25,28.75,111,no
+Sample MontLC DS 70,Montelukast + Levocetirizine,10 mg + 5 mg,Tablet,Strip of 6 tablets,Sample Pharma F,137.00,131.00,89.01,125.35,0,yes
+Sample Alben Max 94,Albendazole,200 mg/5 ml,Capsule,Strip of 10 capsules,Sample Pharma G,27.00,24.00,17.67,24.66,0,yes
+Sample Sample Mero 63,Meropenem,1 g,IV Infusion,100 ml bottle,Sample Pharma D,463.00,435.00,313.85,395.57,115,yes
