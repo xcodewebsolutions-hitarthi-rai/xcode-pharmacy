@@ -16,7 +16,7 @@ const baseUrlIdx = args.indexOf('--base-url');
 const rawBaseUrl =
   (baseUrlIdx !== -1 && args[baseUrlIdx + 1]) ||
   process.env.NEXT_PUBLIC_SITE_URL ||
-  'https://xcode-pharmacy-demo.vercel.app';
+  'https://xcode-pharmacy.vercel.app';
 
 const baseUrl = rawBaseUrl.replace(/\/+$/, '');
 const outputDir = path.join(process.cwd(), 'public', 'qr');
